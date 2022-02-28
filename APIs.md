@@ -6,8 +6,8 @@ Live “swagger” documentation on the REST API is available on the [NCATS GSRS
 
 For more details on the substance JSON, available searching fields, and their meaning, consider looking at [data dictionary (from the sidebar click GSRS Data Dictionary)](https://gsrs.ncats.nih.gov/#/release) and the [JSON schema (from the sidebar click GSRS JSON schema link)](https://gsrs.ncats.nih.gov/#/release). 
 
-## A couple are highlighted below:
-### Image-to-chemical structure REST API (molvec).
+### A couple are highlighted below:
+#### Image-to-chemical structure REST API (molvec).
 This API end point (/api/v1/substances/ocrStructure) will convert a binary image file POST to a molfile for use in registration. This end-point is used extensively in both the GSRS UI and by some other API consumers to help in registration/searching.
 ### Name-resolution REST API.
 This API end point (/resolve/<name>) will query the given name or code across multiple online data sources to attempt to find a chemical structure. This is useful for resolving IUPAC names, CAS numbers, and many other structural identifiers.
