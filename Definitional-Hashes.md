@@ -1,4 +1,4 @@
-[For technical and scientific users] 
+[For technical and scientific users]  
 Each substances has a _definitional hash_ that provides a concise, machine-readable definition of the factors that make each substance unique. The idea is that 2 substances that share the same definitional hash are probably equivalent.
 
 The definitional hash consists of a collection of _DefinitionalElement_ objects (key/value/layer triplets)
