@@ -2,11 +2,11 @@
 All operations done in the UI are available via the REST API. The browser front-end is just a direct consumer of the REST API.
 
 ## Substance APIs
-Live “swagger” documentation on the REST API is available on the [NCATS GSRS Project Page - Swagger API Docs](https://gsrs.ncats.nih.gov/#/api). While the basics are present, there are some advanced features that aren’t completely documented here. The swagger documentation mostly concerns how the basic URL patterns for the API endpoints are constructed, but not how the responses are organized. 
+Live Swagger documentation on the REST API is available on the [NCATS GSRS Project Page - Swagger API Docs](https://gsrs.ncats.nih.gov/#/api). While the basics are present, there are some advanced features that are not documented here. The Swagger documentation mostly concerns how the basic URL patterns for the API endpoints are constructed, but not how the responses are organized. 
 
-For more details on the substance JSON, available searching fields, and their meaning, consider looking at [data dictionary (from the sidebar click GSRS Data Dictionary)](https://gsrs.ncats.nih.gov/#/release) and the [JSON schema (from the sidebar click GSRS JSON schema link)](https://gsrs.ncats.nih.gov/#/release). 
+For more details on the substance JSON, available searching fields, and their meaning, consider looking at [data dictionary](https://github.com/ncats/GSRSFrontend/blob/development_3.0/substance_dictionary/dictionary_current_all_entities.xlsx) and the [JSON schema](https://gsrs.ncats.nih.gov/downloads/GSRS_schema_2_0_0.json). 
 
-### A couple are highlighted below:
+### Below are select examples:
 #### Image-to-chemical structure REST API (molvec).
 This API end point (/api/v1/substances/ocrStructure) will convert a binary image file POST to a molfile for use in registration. This end-point is used extensively in both the GSRS UI and by some other API consumers to help in registration/searching.
 ### Name-resolution REST API.
