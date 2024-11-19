@@ -13,7 +13,7 @@ The Knowledge Center is a consolidated list of documentation for GSRS.
  |---|---|---|---|
  | [Installation Instructions](https://github.com/ncats/gsrs3-main-deployment/blob/main/README.md)  $\&#x1F5CE$ | Step by step guide to installing an instance of GSRS. | Installer | Dec 2023 |
  | [Architecture Overview] $\&#x2B73$ |  | Developers | Apr 2024 |
- | [Bulk Indexing](https://github.com/ncats/gsrs-ci/blob/gsrs-example-deployment/docs/bulk-indexing.md)  $\&#x1F5CE$ |  | Developers | Mar 2024 |
+ | [Bulk Indexing](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/bulk-indexing.md)  $\&#x1F5CE$ |  | Developers | Mar 2024 |
 
 </details>
 
@@ -73,8 +73,8 @@ The Knowledge Center is a consolidated list of documentation for GSRS.
  | Title | Description | Target Audience | Last Updated |
  |---|---|---|---|
  | [APIs](./APIs) | A list and description of the APIs available. | Developers | Feb 2022 |
- | [Run an export with Curl](/ncats/gsrs-ci/blob/gsrs-example-deployment/docs/run-an-export-with-curl.md) $\&#x1F5CE$ | A guide to automate an asynchronous process for frequently run exports. | Developers and Data Mangers | Jan 2024 |
- | [The Backend login Process](/ncats/gsrs-ci/blob/gsrs-example-deployment/docs/the-backend-login-process.md) $\&#x1F5CE$ | The process to login on the command line to help with debugging, testing, and automation. | Developers and Data Mangers | Jan 2024 |
+ | [Run an export with Curl](/ncats/gsrs3-main-deployment/blob/main/docs/run-an-export-with-curl.md) $\&#x1F5CE$ | A guide to automate an asynchronous process for frequently run exports. | Developers and Data Mangers | Jan 2024 |
+ | [The Backend login Process](/ncats/gsrs3-main-deployment/blob/main/docs/the-backend-login-process.md) $\&#x1F5CE$ | The process to login on the command line to help with debugging, testing, and automation. | Developers and Data Mangers | Jan 2024 |
  | [Definitional Hashes](./Definitional-Hashes) | Explanation of the definitional hash in GSRS for identifying substances. | Technical and Scientific Users | Feb 2022 | 
  | [GSRS Drawing Tool](./GSRS-Drawing-Tool) |  | Technical and Scientific Users | Feb 2022 |
  | [Substance Registration Tasks in the GSRS REST API] $\&#x2B73$ |  | Developers | Apr 2024 |
