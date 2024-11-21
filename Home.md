@@ -10,9 +10,9 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 
 ### General
 
-* [GSRS User Manual](https://github.com/ncats/gsrs-ci/wiki/User-Guide)
+* [GSRS User Manual](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide)
 * GSRS REST API 
-  * [Overview of REST API for Users](https://github.com/ncats/gsrs-ci/wiki/APIs): This section offers an overview of the application, its purpose, and the benefits it provides.    
+  * [Overview of REST API for Users](https://github.com/ncats/gsrs3-main-deployment/wiki/APIs): This section offers an overview of the application, its purpose, and the benefits it provides.    
   * [GSRS REST API Inventory](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/REST_API_Endpoints.md)  
 * [FAQs](./Frequently-Asked-Questions): Compilation of frequently asked questions (FAQs) with detailed answers to address common user queries. 
 <!---
@@ -24,7 +24,7 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 * [Server setup guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/public_example_instructions_to_install_%26_configure_Tomcat_pull_%26_build_the_code_deploy_configure_and_test_GSRSv3.0.md)
 <!--
 * How configuration works guide -->
-* :file_folder:[Create GSRS Data Manager/Admin Level Users](https://github.com/ncats/gsrs-ci/blob/9ada38173a811cd8b39c97f41583809b7f45f7f1/docs/GSRS%20Data%20Management%20and%20Admin%20Module.docx)
+* :file_folder:[Create GSRS Data Manager/Admin Level Users](https://github.com/ncats/gsrs3-main-deployment/blob/9ada38173a811cd8b39c97f41583809b7f45f7f1/docs/GSRS%20Data%20Management%20and%20Admin%20Module.docx)
 <!--
 * How to do admin tasks in the REST API -->
 
@@ -52,7 +52,7 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 * [Authentication and Authorization (SSO) guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/authentication_and_authorization_guide.md)
 * [Installation of Additional Entity services guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/installation-of-additional-microservices-guide.md)
 * GSRS Extensions
-    * [GSRS Extensions List](https://github.com/ncats/gsrs-ci/blob/1d9e95e3c88dd0f9ec6ae371aaa00c3432bc42f2/docs/GSRS_Extensions_and_Plubgins.md)
+    * [GSRS Extensions List](https://github.com/ncats/gsrs3-main-deployment/blob/1d9e95e3c88dd0f9ec6ae371aaa00c3432bc42f2/docs/GSRS_Extensions_and_Plubgins.md)
     * [How To Write an Entity Processor](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/How%20To%20Write%20an%20Entity%20Processor.md) 
     * [How To Write an Index Value Maker](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/How%20To%20Write%20an%20Index%20Value%20Maker.md) 
 * [Guide for building the front end](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-the-frontend-microservice-auto-build-works-and-options.md)
@@ -66,8 +66,8 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 ### Miscellaneous
 * [GSRS Backend Login](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/the-backend-login-process.md): How to Login on the Command Line
 * <a href="https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/bulk-indexing.md">Bulk Indexing</a>: Create bulk indexes of text using Lucene Java libraries
-* <a href="https://github.com/ncats/gsrs-ci/wiki/GSRS-Drawing-Tool">GSRS Drawing Tool</a>: a javascript-based tool called JSDraw used for browser-based chemical drawing
-* <a href="https://github.com/ncats/gsrs-ci/wiki/Definitional-Hashes">Definitional Hashes</a>: Each substance has a definitional hash that provides a concise, machine-readable definition of the factors that make each substance unique.
+* <a href="https://github.com/ncats/gsrs3-main-deployment/wiki/GSRS-Drawing-Tool">GSRS Drawing Tool</a>: a javascript-based tool called JSDraw used for browser-based chemical drawing
+* <a href="https://github.com/ncats/gsrs3-main-deployment/wiki/Definitional-Hashes">Definitional Hashes</a>: Each substance has a definitional hash that provides a concise, machine-readable definition of the factors that make each substance unique.
 
 ---
 > [!TIP]

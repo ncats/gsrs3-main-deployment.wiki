@@ -234,13 +234,13 @@ GSRS is a chemically aware system and can make use of chemical structure formats
 ![image](https://github.com/user-attachments/assets/efaf509a-4ada-449a-8368-b9bcb2883002)
 5.	Use the chemical drawing tools to draw or import a chemical structure in the structure search window.
 There are many ways to import, draw or obtain a machine-readable structure.  The four main ways to import structures are:   
-a)	[Draw Structure](https://github.com/ncats/gsrs-ci/wiki/User-Guide#draw-structure) 
-b)	[Get Structure from Name](https://github.com/ncats/gsrs-ci/wiki/User-Guide#get-structure-from-name)
-c)	[Load Image](https://github.com/ncats/gsrs-ci/wiki/User-Guide#load-image)
-d)	[Import Structure from Molfile or SMILES](https://github.com/ncats/gsrs-ci/wiki/User-Guide#import-structure) 
+a)	[Draw Structure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#draw-structure) 
+b)	[Get Structure from Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#get-structure-from-name)
+c)	[Load Image](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#load-image)
+d)	[Import Structure from Molfile or SMILES](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#import-structure) 
 ![image](https://github.com/user-attachments/assets/b3070b4e-bd14-4767-9c8a-96cba8b9eff7)
 ![image](https://github.com/user-attachments/assets/6315c80d-6e17-46f4-9393-b6b6342744b4)
-6.	[Select search type](https://github.com/ncats/gsrs-ci/wiki/User-Guide#search-type): [Substructure](https://github.com/ncats/gsrs-ci/wiki/User-Guide#substructure), [similarity](https://github.com/ncats/gsrs-ci/wiki/User-Guide#similarity), [exact](https://github.com/ncats/gsrs-ci/wiki/User-Guide#exact), [flex](https://github.com/ncats/gsrs-ci/wiki/User-Guide#flex), [flex _plus_](https://github.com/ncats/gsrs-ci/wiki/User-Guide#flex-plus)
+6.	[Select search type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#search-type): [Substructure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#substructure), [similarity](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#similarity), [exact](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#exact), [flex](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#flex), [flex _plus_](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#flex-plus)
 7.	 Click Search icon
 
 ### Draw Structure 
@@ -341,12 +341,12 @@ GSRS supports sequence searches to find proteins and nucleic acids. The query se
 7.	![image](https://github.com/user-attachments/assets/574890e3-3d78-4595-a9e9-21bfcdb79066) **Click on clean sequence button.** This will remove spaces, dashes, numbers, and delimiters from the text box. (e.g., A-C-D will convert to ACD in the window.)
 8.	There are three parameters that need to be set:
 
-    a.	[Search identity cutoff](https://github.com/ncats/gsrs-ci/wiki/User-Guide#search-identity).  The default Search Identity cutoff is 0.9. 
+    a.	[Search identity cutoff](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#search-identity).  The default Search Identity cutoff is 0.9. 
 The recommended cutoff is 0.98.
 
-    b.	[Cutoff type](https://github.com/ncats/gsrs-ci/wiki/User-Guide#cutoff-type): Contains [Alignment Match](https://github.com/ncats/gsrs-ci/wiki/User-Guide#contains-alignment-match) or [Global Alignment Match](https://github.com/ncats/gsrs-ci/wiki/User-Guide#global-alignment-match)
+    b.	[Cutoff type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#cutoff-type): Contains [Alignment Match](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#contains-alignment-match) or [Global Alignment Match](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#global-alignment-match)
 
-    c.	[Sequence type](https://github.com/ncats/gsrs-ci/wiki/User-Guide#sequence-type): Protein or Nucleic Acid
+    c.	[Sequence type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#sequence-type): Protein or Nucleic Acid
 
 9.	Click Search
 
@@ -418,7 +418,7 @@ The minimal requirements* to complete a registration form are:
 2.	One Name. Appendix III. Examples of Names and Type.
 3.	Unique molecular composition or taxonomy
 
-**REMINDER: [Search ](https://github.com/ncats/gsrs-ci/wiki/User-Guide#search) for the substance in GSRS before registering to avoid entering duplicates.**
+**REMINDER: [Search ](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#search) for the substance in GSRS before registering to avoid entering duplicates.**
 
 ***While the above are the minimal requirements to submit a substance, more information is needed to verify the identity. Registrars will double-check the data inputted. Unique substance definitions that can be cross-referenced to reliable sources will receive a UNII.**
 
@@ -436,7 +436,7 @@ Before registering, determine if there is enough information to deem the substan
     - a.	Proprietary/Confidential. Access is set to PROTECTED by default. The padlock icon is locked.
     - b.	Public. For publicly available substance definitions, click on the padlock Record Level Access icon, and uncheck the PROTECTED box. The padlock icon will become unlocked icon. 
 5.	Go to Definitional References region located at the bottom of the Overview section. The region will turn light grey as you hover over it. Click on it to expand the region. This will reveal references if any have been added.
-6.	Click on Create new (+) to add a reference. The required fields are Source Type and Source Text/Citation. See [Appendix I. Examples of Definitional References](https://github.com/ncats/gsrs-ci/wiki/User-Guide#appendix-i-examples-of-definitional-references) for examples. 
+6.	Click on Create new (+) to add a reference. The required fields are Source Type and Source Text/Citation. See [Appendix I. Examples of Definitional References](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#appendix-i-examples-of-definitional-references) for examples. 
 Note: If you have entered at least one reference in the form prior to filling out this section, you will have the option to reuse a reference.
 7.	Click on Source Type drop-down arrow. Scroll is on the right. Scroll up and down to view all sources. 
 8.	Click on Source Text/Citation text field. Enter the citation.
@@ -468,7 +468,7 @@ Substances with data stored as file types other than JSON or non-standard JSON f
 #### Representative
 Representative indicates the definition represents a generalized assumption about the substance. These substances may exist in an amorphous state or their molecular composition slightly varies from sample to sample (naturally occurring inorganic polymers, modified natural products). Substances maybe registered using the Concept form and upgraded to a different class as more information is received (e.g., cosmetic ingredients with vague definitions)
 ### Other references
-All names, codes, relationships, properties, etc. should be cited. The References section automatically appends each created reference. Add, update, or remove references when appropriate. You may reuse any reference, including the definitional reference, when citing information. Avoid “Creating new (+)” references when they can be reused. Be sure to check the Public Domain checkbox for all public references. Lock confidential or proprietary references by clicking on the Access padlock icon and check PROTECTED. See [Appendix I. Examples of Definitional References](https://github.com/ncats/gsrs-ci/wiki/User-Guide#appendix-i-examples-of-definitional-references) for examples.
+All names, codes, relationships, properties, etc. should be cited. The References section automatically appends each created reference. Add, update, or remove references when appropriate. You may reuse any reference, including the definitional reference, when citing information. Avoid “Creating new (+)” references when they can be reused. Be sure to check the Public Domain checkbox for all public references. Lock confidential or proprietary references by clicking on the Access padlock icon and check PROTECTED. See [Appendix I. Examples of Definitional References](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#appendix-i-examples-of-definitional-references) for examples.
 
 ## Names
 The Names section accommodates multiple names, synonyms, and codes.  **A minimum of one name is required for every record.** By default, the first name entered is the Display Name (DN). The Display Name should be one that best describes the substance or the commonly used name. You may change it by clicking the DN button next to Name text field. 
@@ -481,7 +481,7 @@ The Names section accommodates multiple names, synonyms, and codes.  **A minimum
 
 1.	Scroll down to the Names section.
 2.	Click on the Add Names (+) button.
-3.	Enter the name (required) in the text field and format names according to [Type](https://github.com/ncats/gsrs-ci/wiki/User-Guide/_edit#_Types_of_Names).
+3.	Enter the name (required) in the text field and format names according to [Type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Types_of_Names).
 Note: GSRS used to standardize all names uppercase and the brackets, if any, to parentheses. Names in this format can still be found in GSRS. However, please follow the naming rules described herein going forward. 
 4.	Click on the drop-down arrow and select a Type (required).
 Common Name is the default for any new name. The Type must be changed if the name being entered into GSRS is a Code, Systematic Same, etc.
@@ -507,7 +507,7 @@ The Languages field indicates the origin of the name. English is the default lan
 4.	Select a language.
 
 #### Domains
-The Domains field denotes the type of product (e.g., biologic, drug, cosmetic, etc). This is done when adding an [Official Name](https://github.com/ncats/gsrs-ci/wiki/User-Guide/_edit#_Official_name) to the document.  Other types of names, such as a code or systematic name, do not need a Domain tag. Update when known. You may leave blank if you are unsure.
+The Domains field denotes the type of product (e.g., biologic, drug, cosmetic, etc). This is done when adding an [Official Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Official_name) to the document.  Other types of names, such as a code or systematic name, do not need a Domain tag. Update when known. You may leave blank if you are unsure.
 
 **Change Domains**
 1.	Click inside the Domains field to view available options.
@@ -524,7 +524,7 @@ The jurisdiction indicates the language of origin or the country, region, territ
 **Examples of types of names and format**
 ![image](https://github.com/user-attachments/assets/eaed4bd7-6b35-4b54-a119-735fd106ea57)
 #### Official name
-An official name is designated by an organization or governing body such as INN, USAN, JP, etc. The format is proper case (i.e., First Letter of All Words Capitalized). The [language](https://github.com/ncats/gsrs-ci/wiki/User-Guide#languages), [domain](https://github.com/ncats/gsrs-ci/wiki/User-Guide#domains)and [jurisdiction](https://github.com/ncats/gsrs-ci/wiki/User-Guide#jurisdiction) should be added too, especially when the name is not in English (e.g., The drug name is 艾瑞利, the language is Chinese, the jurisdiction is China). It is inferred that the language is English and the jurisdiction is the United States if these fields are left blank. The United States may also be used as the jurisdiction when the name is used globally. 
+An official name is designated by an organization or governing body such as INN, USAN, JP, etc. The format is proper case (i.e., First Letter of All Words Capitalized). The [language](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#languages), [domain](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#domains)and [jurisdiction](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#jurisdiction) should be added too, especially when the name is not in English (e.g., The drug name is 艾瑞利, the language is Chinese, the jurisdiction is China). It is inferred that the language is English and the jurisdiction is the United States if these fields are left blank. The United States may also be used as the jurisdiction when the name is used globally. 
 **Instructions**
 1.	Scroll down to the Names section.
 2.	Click on the Add Names (+) button.
@@ -561,7 +561,7 @@ NSC Numbers were originally known as Cancer Chemotherapy National Service Center
 ![image](https://github.com/user-attachments/assets/a3a26d0d-191e-49c9-8c7c-41012e15bede)
 
 #### Common name
-Common names are names used globally to refer to a substance. It is usually short, unique, and easy to recognize. Common names also include generic names assigned by INN, INCI, and/or USAN. Except for ones assigned by INN, common names should be formatted using sentence case, where the first letter of the name is capitalized and all other letters are lower case (e.g., Isopropyl alcohol). INN use all lowercase letters. Furthermore, names given by an organization need source tags (e.g., iloprost [INN]). See [source tag](https://github.com/ncats/gsrs-ci/wiki/User-Guide#source-tag) section.
+Common names are names used globally to refer to a substance. It is usually short, unique, and easy to recognize. Common names also include generic names assigned by INN, INCI, and/or USAN. Except for ones assigned by INN, common names should be formatted using sentence case, where the first letter of the name is capitalized and all other letters are lower case (e.g., Isopropyl alcohol). INN use all lowercase letters. Furthermore, names given by an organization need source tags (e.g., iloprost [INN]). See [source tag](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#source-tag) section.
 #### Systematic name
 The systematic name of a chemical is derived directly from the molecular structure using rules, such as an International Union of Pure and Applied Chemistry (IUPAC) name. Likewise, the chemical structure can be created from the name. The systematic name should be formatted using sentence case (e.g., 2-Propanol).
 ### Source tag
@@ -573,7 +573,7 @@ Source tags are added to names to enable rapid data retrieval. They are also use
 
 ***
 ## Codes (i.e., identification (ID) numbers)
-Codes are identification (ID) numbers assigned to substances typically for cataloguing, databasing or registration purposes. Unlike [code names](https://github.com/ncats/gsrs-ci/wiki/User-Guide#code-ie-code-names) that are used to mask the identity of a substance during research and development or assigned when a name has not been chosen yet, codes described here are typically autogenerated by an organization and are unique.
+Codes are identification (ID) numbers assigned to substances typically for cataloguing, databasing or registration purposes. Unlike [code names](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#code-ie-code-names) that are used to mask the identity of a substance during research and development or assigned when a name has not been chosen yet, codes described here are typically autogenerated by an organization and are unique.
 The Codes section accommodates multiple codes. By default, the section is collapsed, but it can be expanded to add and view more codes. There are four main parts of a code are Code System, Type, code, and reference.
 
 **Entering codes**
