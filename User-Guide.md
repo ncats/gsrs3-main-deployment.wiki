@@ -322,7 +322,12 @@ The flex search feature enables you to find chemicals of different stereochemist
 ![image](https://github.com/user-attachments/assets/e20dab43-ba23-4bf1-97ad-c278b1553044)
 
 #### Flex _Plus_
-The flex plus search feature enables you to perform a flex search that ignores stereochemistry.
+The flex plus feature performs a search of only a moiety and ignores stereochemistry. 
+
+For example, a Flex _Plus_ structure search of atorvastatin calcium trihydrate [UNII 48A5M73Z4Q](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/9b797e83-6e3b-4a2d-9705-1ec284a6b829) would ignore the stereochemistry, calcium salt, and water molecules. The results should include atorvastatin of various stereochemistry, salts, and hydrates. This eliminates the need to remove ions, water, and/or salts in the query.
+
+
+
 
 ***
 
