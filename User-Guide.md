@@ -131,9 +131,9 @@ Each group has a text field to allow you to type and search for facets by name. 
     * Items per page. Options available range from 5 to 100 items per page 
     * Sequentially using arrowhead icons: 
        *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image042.jpg) Jump to first page
-       *   ![image](https://github.com/user-attachments/assets/e2ebbd48-cae3-4e71-8947-4cc01fd0278f) move back one page
+       *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image043.jpg) move back one page
        *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image044.jpg) move forward one page
-       *   ![image](https://github.com/user-attachments/assets/f5418ac0-fab5-427f-bbb0-b7c34af8d4ac) Skip to last page  
+       *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image045.jpg) Skip to last page  
     * Typing the page number. This feature is also located at the bottom of the webpage.
 
 ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image047.jpg)
@@ -186,16 +186,16 @@ Many file formats are available for export.
 * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image058.png) Add to List  icon allows you to save search results. Available to logged in users.
 
 ### Export instructions
-1. ![image](https://github.com/user-attachments/assets/bc8c56b1-e743-486b-b0bc-26efeb719518) Click on Export icon
+1. ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image054.png) Click on Export icon
 
 2.	Select desired file type of the download
-![image](https://github.com/user-attachments/assets/be16840d-7737-43c1-9759-a165deb9e744)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image060.jpg)
 
-3. ![image](https://github.com/user-attachments/assets/7ae46ada-7b97-4cb2-a7f6-022c9938ec5a) **The Export Preset Options by default is set to PUBLIC_DATA_ONLY. For private records select the “Include Private Data” box.**
+3. ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image062.png) **The Export Preset Options by default is set to PUBLIC_DATA_ONLY. For private records select the “Include Private Data” box.**
 To change export parameters:
     * Click on drop-down arrow to view and change options
-    * ![image](https://github.com/user-attachments/assets/7f769cad-1698-4400-9c9c-f48d895caa13) Click Remove Preset icon to remove options selected
-    * ![image](https://github.com/user-attachments/assets/6efd3fe2-f13a-4102-a23d-33b62a57ec54) Click on Edit Preset Options for advanced export options.  
+    * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image064.png) Click Remove Preset icon to remove options selected
+    * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image066.png) Click on Edit Preset Options for advanced export options.  
 
 Options are divided into three categories. This guide will not provide extensive details for each. Carefully read all the factors if you choose to change them. Otherwise, use the default settings. Remember that the data that you export can be curated in a separate editor. 
 * **Expander**. Factors that control the behavior of a Java class that appends related objects when examining a data object before the object is shared
