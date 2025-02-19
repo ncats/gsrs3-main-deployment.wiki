@@ -78,36 +78,36 @@ The Browse Substances feature lists all substance records in GSRS. The webpage t
 
 ### Filters
 #### Facet View
-![image](https://github.com/user-attachments/assets/949db331-f0cb-47a9-895c-34bf11a5c56f)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image015.png)
 
 The Facets View allows you to view filters related to specific types of records, such as substance codes and organisms. This feature is only available to users who log in. It is in the upper left-hand corner under the GSRS logo.  The initial view is set to Default. You can change the view by clicking the down arrow to open the drop-down menu.  
 
 #### Facets pane
 Facets are available to help refine the search. Expand facet groups by clicking the down arrow/caret highlighted above.  The number of substance records that match the filter criteria are shown to the right. To the left of each filter category name is a green checkbox; check the box of the criteria you want and click Apply. The browser will refresh and reveal those records. 
 
-![image](https://github.com/user-attachments/assets/c18484af-58eb-4d5c-9235-0d69dc4a5ec4)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image017.png)
 
 #### Any Match and All Match feature
 By default, the filters are applied as “Any Match” and will return all records that match any one of the selected options. When selecting more than one facet within a group, the option “All Match” will appear. The All Match indicates you only want records that match all of the selected criteria.
  
-![image](https://github.com/user-attachments/assets/79d35949-e250-43ec-b437-2eaf3afe4134)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image019.png)
 
 #### Search for facets by name
 Each group has a text field to allow you to type and search for facets by name. This feature is useful when a group contains numerous names that are not explicitly displayed.  Click on “More…,” located at the bottom of the displayed list.  Ten more facets will appear.  Similarly, “Show Less” will hide 10 facets.
 
-![image](https://github.com/user-attachments/assets/81f7987e-5711-47d2-8499-648546ee4f4e)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image021.jpg)
 
 ### Header with filter and viewing options 
 * A header is located on all pages that list more than one substance. The header includes advanced viewing and search features. 
-* ![image](https://github.com/user-attachments/assets/9ada2a02-29f1-422b-a1e0-ce3df2759ac8) Facet applied to query 
-* ![image](https://github.com/user-attachments/assets/df549a5e-e79c-4a1d-ab1b-3af58c04eb31) Click on the trash can icon to remove a filter 
-* ![image](https://github.com/user-attachments/assets/30d48f0f-056d-48d6-8d98-6697af34bbd5) Go to Advanced Search by clicking on the pencil icon
-* ![image](https://github.com/user-attachments/assets/d969f2f8-4714-4d7f-8c30-a1e0f2c9455c) Reset button removes applied filters
+* ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image023.jpg) Facet applied to query 
+* ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image025.png) Click on the trash can icon to remove a filter 
+* ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/editBlue.png) Go to Advanced Search by clicking on the pencil icon
+* ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image025.png) Reset button removes applied filters
 * Record viewing options: 
-    * ![image](https://github.com/user-attachments/assets/fa6a8845-d348-4e13-9fa0-49946c09510a) List
-    * ![image](https://github.com/user-attachments/assets/38e9bab3-6339-4087-a318-18108d94623b) Full
-    * ![image](https://github.com/user-attachments/assets/9bcc55b5-d424-4b4c-9e4c-5a654107f57b)  Tile
-        * ![image](https://github.com/user-attachments/assets/e10b16ff-8f67-4fe8-a46a-8a139f7b9eab)
+    * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image031.png) List
+    * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image033.png) Full
+    * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image035.png)  Tile
+        * ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image037.png)
 
 * Sort by:
     * Relevance
@@ -125,48 +125,48 @@ Each group has a text field to allow you to type and search for facets by name. 
     * n is the total number of records returned.
     * This feature is also located at the bottom of the webpage.
 
- ![image](https://github.com/user-attachments/assets/77c8b27e-590f-4f6c-a757-9035f26cefdc)
+ ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image039.png)
 
 * Paginators. Navigate by:
     * Items per page. Options available range from 5 to 100 items per page 
     * Sequentially using arrowhead icons: 
-       *   ![image](https://github.com/user-attachments/assets/6c009af9-1212-4e77-b4dd-ce5b87b12d1d) Jump to first page
+       *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image042.jpg) Jump to first page
        *   ![image](https://github.com/user-attachments/assets/e2ebbd48-cae3-4e71-8947-4cc01fd0278f) move back one page
-       *   ![image](https://github.com/user-attachments/assets/a6543149-b7d4-41b2-9182-7bdc18bf9f2d) move forward one page
+       *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image044.jpg) move forward one page
        *   ![image](https://github.com/user-attachments/assets/f5418ac0-fab5-427f-bbb0-b7c34af8d4ac) Skip to last page  
     * Typing the page number. This feature is also located at the bottom of the webpage.
 
-![image](https://github.com/user-attachments/assets/b9a337d5-7280-4815-8dac-0b6c539ad720)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image047.jpg)
 
 * “Search Within Results” text field. You may search within the results by entering a name or part of a name. Wildcards (e.g., *) and many other query symbols are allowed. 
 
-![image](https://github.com/user-attachments/assets/e1254195-a2ec-402e-bebd-0b95438fe8bd)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image048.png)
 
 ## Substance actions
 Quick commands are available below the image of chemicals structure and the substance logos.
-### ![image](https://github.com/user-attachments/assets/b10663f0-9645-486d-b1d5-b458bb2ec12a) Download 
+### ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image001.png) Download 
 * Chemicals – Molfile, JSON
 * Protein –Fasta, JSON
 * Polymer – Molfile, JSON
 * Nucleic Acid – Fasta, JSON
 * Structurally Diverse, Concept, Mixture, Specified Substance Group 1 - JSON 
-### ![image](https://github.com/user-attachments/assets/3b2076ca-2b3f-41ec-8663-535aea812dbf) Search 
+### ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image002.png) Search 
 * Chemicals – transfer the structure to the Structure Search interface; there is right click option to open in new tab/window.
 * Protein – Sequence Search; select subunit Similarity Search
 * Polymer - transfer the structure to the Structure Search interface
 * Nucleic Acid - Sequence Search; select subunit Similarity Search
 * Search not applicable for Structurally Diverse, Concept, Mixture, Group 1 and Group 3 Specified Substance
 ### Users with elevated privileges can:
-  #### ![image](https://github.com/user-attachments/assets/df54c779-6369-4b8b-bfbd-d5ceca2a25df) Edit 
+  #### ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/editBlack.png) Edit 
 Registrars and users with elevated privileges can edit substance definition and details. 
-  #### ![image](https://github.com/user-attachments/assets/560d9277-e9a0-4d1b-ae7a-eb12d535d20d) Copy 
+  #### ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image005.png) Copy 
 * Copy Substance to New Form for the whole substance record
 * Copy Definition to New Form to get the definition to register a new substance
 
-![image](https://github.com/user-attachments/assets/25fb2a0f-718a-45eb-a830-aab3c3e3c4cb)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image052.png)
 
 ## Export substance records
-![image](https://github.com/user-attachments/assets/1849ead8-6ba2-4580-800a-33c73d01f748)Users with an account have the option to Export substance records from queries.
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image054.png) Users with an account have the option to Export substance records from queries.
 
 ### File formats 
 Many file formats are available for export.
@@ -181,9 +181,9 @@ Many file formats are available for export.
 * Names only, tab delimited (.txt). File extension of export will be .names.txt. You can change the file extension to .txt and it will not corrupt the file.
 * Relationships, tab-delimited (rel.txt). File extension of export will be .relationships.txt. You can change the file extension to .txt and it will not corrupt the file.
 
-![image](https://github.com/user-attachments/assets/92f92044-980d-4e8f-b0df-fa9d56a84daa)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image056.png)
 
-* ![image](https://github.com/user-attachments/assets/afe77f67-dadd-48a3-8204-82e59fa50f0b) Add to List  icon allows you to save search results. Available to logged in users.
+* ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image058.png) Add to List  icon allows you to save search results. Available to logged in users.
 
 ### Export instructions
 1. ![image](https://github.com/user-attachments/assets/bc8c56b1-e743-486b-b0bc-26efeb719518) Click on Export icon
