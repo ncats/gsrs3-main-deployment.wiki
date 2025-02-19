@@ -203,10 +203,10 @@ Options are divided into three categories. This guide will not provide extensive
 * **Exporter Settings**. Options listed are based on file type selected. Some file types do not options.
 
 4.	Buttons for saving and discarding changes to parameters:
-    * Cancel or click out of window to exit
-    * Hide Preset Options to hide options
-    * Discard Unsaved Changes
-    * Save New Config
+    *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image068.png) Cancel or click out of window to exit
+    *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image070.png) Hide Preset Options to hide options
+    *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image072.png) Discard Unsaved Changes
+    *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image074.png) Save New Config
     * Save Changes
 5.	Set file name in “Please enter a file name:” text box or use default name.
 6.	Click Export icon to export. Large downloads need time to compile the records. You can continue using GSRS while waiting.
