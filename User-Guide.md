@@ -18,7 +18,7 @@ GSRS is a database of substances, which are real things that can be definitively
 There are many ways to access GSRS.
 
 * Search by UNII, name, or unique identifier, see [FDA GSRS UNII Search Service](https://precision.fda.gov/uniisearch)
-* Search by UNII, chemical structure, sequence (protein or nucleic acid), name, or unique identifier, see [Public NIH GSRS Database](https://gsrs.ncats.nih.gov/ginas/app/beta/)
+* Search by UNII, chemical structure, sequence (protein or nucleic acid), name, or unique identifier, see [Public NIH GSRS Database](https://gsrs.ncats.nih.gov/ginas/app/ui/home)
 * Developers and informaticians, see [https://gsrs.ncats.nih.gov/#/](https://gsrs.ncats.nih.gov/)
 
 To this end, this guide explains how to browse, search, and register a new substance (chemical, protein, nucleic acid, polymer, structurally diverse, mixture and concept) in GSRS. Carefully read the guide to ensure the correct form is selected when registering substances. Note that features will vary depending on your instance of GSRS. Some instances have forms for registering products, applications, and impurities, which are not covered here.
@@ -36,7 +36,7 @@ The homepage contains a blue menu bar on the top that is accessible from all web
 
 ### Navigation Pane
 The blue Navigation Pane located at the top includes the following:
-* **Home button.** Navigates back to https://gsrs.ncats.nih.gov/ginas/app/beta/ 
+* **Home button.** Navigates back to https://gsrs.ncats.nih.gov/ginas/app/ui/home 
 * **Menu button.** Expands to display options to register, browse, and search for substances.
 * **Browse Substances button.** Browse all GSRS records
 * **Register**
