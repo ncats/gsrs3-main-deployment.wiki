@@ -207,10 +207,10 @@ Options are divided into three categories. This guide will not provide extensive
     *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image070.png) Hide Preset Options to hide options
     *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image072.png) Discard Unsaved Changes
     *  ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image074.png) Save New Config
-    * Save Changes
+    *   ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image076.png) Save Changes
 5.	Set file name in “Please enter a file name:” text box or use default name.
-6.	Click Export icon to export. Large downloads need time to compile the records. You can continue using GSRS while waiting.
-7.	![image](https://github.com/user-attachments/assets/f551911d-0577-43d2-b1d2-ff7250096ec9) To check on status of the export, go to the user icon in the upper right-hand corner of the webpage
+6.	![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image078.png) Click Export icon to export. Large downloads need time to compile the records. You can continue using GSRS while waiting.
+7.	![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image080.png) To check on status of the export, go to the user icon in the upper right-hand corner of the webpage
 8.	Click on User Downloads
 9.	Status will say “Export complete” when it is ready 
 10.	Click on Download icon
