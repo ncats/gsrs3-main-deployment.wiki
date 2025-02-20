@@ -215,7 +215,7 @@ Options are divided into three categories. This guide will not provide extensive
 9.	Status will say “Export complete” when it is ready 
 10.	Click on Download icon
 
-![image](https://github.com/user-attachments/assets/b4b6f67a-5177-496c-b57a-e6cfde35c90f)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image084.jpg)
 
 ***
 
@@ -228,21 +228,22 @@ Users may search for substance by text using the text field for queries located 
 GSRS is a chemically aware system and can make use of chemical structure formats for searching and registration. 
 #### Instructions
 1.	Go to the blue navigation pane located at the top of every GSRS page
-2.	![image](https://github.com/user-attachments/assets/ae735bbb-a21c-449b-9244-e92cba6ac2ee) Click on the Menu icon
+2.	Click on the Menu icon
 3.	Scroll down to Search
 4.	Scroll over and down to Structure Search. This will take you to the Structure Search window. https://gsrs.ncats.nih.gov/ginas/app/beta/structure-search 
-![image](https://github.com/user-attachments/assets/efaf509a-4ada-449a-8368-b9bcb2883002)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image088.jpg)
+
 5.	Use the chemical drawing tools to draw or import a chemical structure in the structure search window.
 There are many ways to import, draw or obtain a machine-readable structure.  The four main ways to import structures are:   
 a)	[Draw Structure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#draw-structure) 
 b)	[Get Structure from Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#get-structure-from-name)
 c)	[Load Image](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#load-image)
 d)	[Import Structure from Molfile or SMILES](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#import-structure) 
-![image](https://github.com/user-attachments/assets/b3070b4e-bd14-4767-9c8a-96cba8b9eff7)
-![image](https://github.com/user-attachments/assets/6315c80d-6e17-46f4-9393-b6b6342744b4)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image091.png)
+
 6.	[Select search type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#search-type): [Substructure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#substructure), [similarity](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#similarity), [exact](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#exact), [flex](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#flex), [flex _plus_](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#flex-plus)
 7.	 Click Search icon
-
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image092.png)
 ### Draw Structure 
 1.	Draw a chemical structure directly into the structure editor using the tools. 
 2.	Select search type
