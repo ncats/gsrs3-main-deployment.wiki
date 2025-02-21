@@ -294,12 +294,12 @@ The option to export is available for chemical structures in the GSRS drawing wi
 3.	Export options
     a.	Copy/paste molfile contents or SMILES string from text field
     b.	Click Export icon 
-![image](https://github.com/user-attachments/assets/fc80d8ad-06ac-4f90-80de-747d3adc9eac)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image098.jpg)
 
 ### Search type
 #### Substructure 
 This type of query is useful for finding a set of chemicals that share a common feature (i.e., substructure, motif, substituent, alert).  Simply input a chemical feature of interest into the structure search window. GSRS will ingest the feature and searches for substances that contain that substructure. This substructure will be highlighted in blue for substances returned in the query. 
-![image](https://github.com/user-attachments/assets/86ee4692-dbf2-431a-a62f-bf9d53bcc2e9)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image100.jpg)
 
 ##### Query atoms
 Complex chemical structure searches that contain attach points, query atoms, and more are supported by GSRS. To access these facets:
@@ -308,19 +308,19 @@ Complex chemical structure searches that contain attach points, query atoms, and
 3.	Scroll down to Attach Point, Query Atoms, and Query. 
 4.	Move the mouse over to the right arrowhead to view options. 
 5.	Select query criteria or type in features when prompted
-![image](https://github.com/user-attachments/assets/df492970-76d6-481b-acaa-d1076c146828)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image102.jpg)
 
 #### Similarity
 The chemical structure similarity feature performs global similarity searches. The similarity is calculated using chemical fingerprints and applying the Tanimoto-Jaccard similarity equation. Therefore, a similarity cutoff value is displayed and adjustable. For example, a Tanimoto-Jaccard coefficient of 0.5 means that the chemical fingerprints of the query chemical and a different chemical have in common 50% of their fingerprints. Similarly, 0 means no fingerprints in common and 1 means both chemicals have all the same features. Keep in mind that 1 does not necessarily mean identical substances since the fingerprints may not capture every single feature. A similarity cutoff of 0.8 is recommended for the best results (i.e., similarity must be greater than 0.8). The lowest coefficient by default is 0.4. Slide the scale left and right to adjust and click search.
-![image](https://github.com/user-attachments/assets/7d068002-1c31-4410-b2fc-d387a6d8ada5)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image103.jpg)
 
 #### Exact
 The exact search feature, as the name implies, searches for an exact chemical. The tautomer will also be returned, if any. This type of search is useful for looking up an identical structure. Note that an exact match on structure does not necessarily mean that the definitions are equivalent, as there are other defining attributes besides the chemical structure.
-![image](https://github.com/user-attachments/assets/b1d33435-a4f0-46ee-a59c-11b1e2d999b7)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image105.jpg)
 
 #### Flex
 The flex search feature enables you to find chemicals of different stereochemistry or configurations, isotope number, salts/solvates, hydrates, tautomers, and mixtures. Note if a salt/solvate or hydrate is explicitly included in the search, then neutral and anhydrous chemicals will not show in the results.
-![image](https://github.com/user-attachments/assets/e20dab43-ba23-4bf1-97ad-c278b1553044)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image107.jpg)
 
 #### Flex _Plus_
 The flex plus feature performs a search of only a moiety and ignores stereochemistry. 
