@@ -327,6 +327,7 @@ The flex plus feature performs a search of only a moiety and ignores stereochemi
 
 For example, a Flex _Plus_ structure search of atorvastatin calcium trihydrate [UNII 48A5M73Z4Q](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/9b797e83-6e3b-4a2d-9705-1ec284a6b829) would ignore the stereochemistry, calcium salt, and water molecules. The results should include atorvastatin of various stereochemistry, salts, and hydrates. This eliminates the need to remove ions, water, and/or salts in the query.
 
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image109.png)
 
 
 
