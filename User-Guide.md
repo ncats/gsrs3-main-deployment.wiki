@@ -341,11 +341,11 @@ GSRS supports sequence searches to find proteins and nucleic acids. The query se
 2.	Click on the Menu icon
 3.	Scroll down to Search
 4.	Scroll over and down to Sequence Search. Sequence search page will open.
-![image](https://github.com/user-attachments/assets/e1951a80-a888-4b74-90f0-c250b5cdfb0f)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image110.jpg)
 
 5.	Copy the sequence of the protein or nucleic acid you want to find. Note: For proteins, ONLY USE ONE-LETTER CODES. (e.g.,  The one-letter code of Alanine-Cysteine-Aspartic acid is  A-C-D.)
 6.	Paste the sequence into the text box
-7.	![image](https://github.com/user-attachments/assets/574890e3-3d78-4595-a9e9-21bfcdb79066) **Click on clean sequence button.** This will remove spaces, dashes, numbers, and delimiters from the text box. (e.g., A-C-D will convert to ACD in the window.)
+7.	![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image112.png) **Click on clean sequence button.** This will remove spaces, dashes, numbers, and delimiters from the text box. (e.g., A-C-D will convert to ACD in the window.)
 8.	There are three parameters that need to be set:
 
     a.	[Search identity cutoff](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#search-identity).  The default Search Identity cutoff is 0.9. 
@@ -357,7 +357,7 @@ The recommended cutoff is 0.98.
 
 9.	Click Search
 
-![image](https://github.com/user-attachments/assets/c2bc5f53-0e46-4e64-92d5-9c7ba6e23f97)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image116.jpg)
 
 #### Search Identity
 The search identify parameter is the similarity cutoff value between the query sequence and records in GSRS. The value is adjustable. The default cutoff value is 0.9. **The recommended cutoff is 0.98.**
