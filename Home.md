@@ -33,6 +33,7 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 * :file_folder:[Data Import Users Guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/Data%20Import%20Users%20Guide.docx)
 * [How to run scheduled jobs using curl](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-to-run-scheduled-jobs-using-curl.md)
 * [How to run an export with Curl](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-to-run-an-export-with-curl.md)
+* [Loading GSRS JSON with rest API](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/Loading-GSRS-JSON-within-the-REST-API.md)
 
 ### Deployment/Installation
 * [Basic Installation and deployment manual](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/public_example_instructions_to_install_%26_configure_Tomcat_pull_%26_build_the_code_deploy_configure_and_test_GSRSv3.0.md)
