@@ -2,7 +2,7 @@
 All operations done in the UI are available via the REST API. The browser front-end is just a direct consumer of the REST API.
 
 ## Substance APIs
-Live Swagger documentation on the REST API is available on the [NCATS GSRS Project Page - Swagger API Docs](https://gsrs.ncats.nih.gov/#/api). While the basics are present, there are some advanced features that are not documented here. The Swagger documentation mostly concerns how the basic URL patterns for the API endpoints are constructed, but not how the responses are organized. 
+Live Swagger documentation on the REST API is available on the [NCATS GSRS Project Page - Swagger API Docs](https://gsrs.ncats.nih.gov/api-documentation). While the basics are present, there are some advanced features that are not documented here. The Swagger documentation mostly concerns how the basic URL patterns for the API endpoints are constructed, but not how the responses are organized. 
 
 For more details on the substance JSON, available searching fields, and their meaning, consider looking at [data dictionary](https://github.com/ncats/GSRSFrontend/blob/development_3.0/substance_dictionary/dictionary_current_all_entities.xlsx) and the [JSON schema](https://gsrs.ncats.nih.gov/downloads/GSRS_schema_2_0_0.json). 
 
