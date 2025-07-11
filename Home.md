@@ -71,15 +71,12 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 * <a href="https://github.com/ncats/gsrs3-main-deployment/wiki/Definitional-Hashes">Definitional Hashes</a>: Each substance has a definitional hash that provides a concise, machine-readable definition of the factors that make each substance unique.
 
 ### Contact 
-For questions concerning ...
 
-Data, UNIIs
+Data, UNIIs questions: [FDA-SRS@fda.hhs.gov](mailto:FDA-SRS@fda.hhs.gov)
 
-[FDA-SRS@fda.hhs.gov](mailto:FDA-SRS@fda.hhs.gov)
+GSRS Software/Code questions: [ncatsgsrs@mail.nih.gov](mailto:ncatsgsrs@mail.nih.gov)
 
-GSRS Software/Code
 
-[ncatsgsrs@mail.nih.gov](mailto:ncatsgsrs@mail.nih.gov)
 ---
 > [!TIP]
 > When you open a link to a Word document within GitHub, GitHub will initially show you an empty page. Click on 'View Raw' to download the document
