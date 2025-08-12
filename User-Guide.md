@@ -637,7 +637,7 @@ Instructions in progress
 Proteins shall be defined by the final expressed sequence; pre-pro-proteins and pro-proteins are excluded.
 
 1. Check for duplicates. 
-     * i. Determine if the protein exists in GSRS by using the [[Sequence Search](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#sequence-protein-or-nucleic-acid)]. 
+     * i. Determine if the protein exists in GSRS by using the [Sequence Search (https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#sequence-protein-or-nucleic-acid)]. 
      * ii. Copy the amino acid sequence from a reliable source and paste it into the text box. Click on the clean sequence button.![alt](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image202.png)
      * iii. Set the Search Identity value to 0.98, Cutoff Type to Global Alignment Match, and Sequence Type to Protein. Click search
      * iv. Review the results. Continue with registering the protein if it does not exist in GSRS.
