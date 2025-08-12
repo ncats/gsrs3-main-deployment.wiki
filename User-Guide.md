@@ -484,11 +484,11 @@ The Names section accommodates multiple names, synonyms, and codes.  **A minimum
 
 ### Entering Names
 
-![image](https://github.com/user-attachments/assets/5f964c77-db3f-40d7-b85f-03594cd40462)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image126.png)
 
 1.	Scroll down to the Names section.
 2.	Click on the Add Names (+) button.
-3.	Enter the name (required) in the text field and format names according to [Type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Types_of_Names).
+3.	Enter the name (required) in the text field and format names according to [Type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#types-of-names).
 Note: GSRS used to standardize all names uppercase and the brackets, if any, to parentheses. Names in this format can still be found in GSRS. However, please follow the naming rules described herein going forward. 
 4.	Click on the drop-down arrow and select a Type (required).
 Common Name is the default for any new name. The Type must be changed if the name being entered into GSRS is a Code, Systematic Same, etc.
@@ -632,17 +632,17 @@ The section accommodates multiple relationships.  By default, the section is col
 1.	Scroll down the form to the Relationships section.
 2.	Click on Add Relationships (+) button.
 3.	Enter the Related Substance. This can be done three ways:
-*a.	Type directly into the text field. GSRS will suggest substances as you write. You may also scroll up or down the list to view suggestions. Click on the correct substance. Then, click on the magnifying glass. 
-*b.	Structure Search. Click on the Structure Search button. Use the chemical drawing tool to draw the structure. Click Search. Review the results. Click on Select Substance. If the substance you are looking for is not available, click on “Seed new registration with structure” which will open a registration form in a new window. Refer to the [Registration](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Minimum_substance_registration) chapter for instructions.
-*c.	Name Search. Click on the Name Search button. Type the name in the text field. Click on the magnifying glass icon. Review the results. Click on Select Substance.
+     * a.	Type directly into the text field. GSRS will suggest substances as you write. You may also scroll up or down the list to view suggestions. Click on the correct substance. Then, click on the magnifying glass. 
+     * b.	Structure Search. Click on the Structure Search button. Use the chemical drawing tool to draw the structure. Click Search. Review the results. Click on Select Substance. If the substance you are looking for is not available, click on “Seed new registration with structure” which will open a registration form in a new window. Refer to the [Registration](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#registering-substance-information) chapter for instructions.
+     * c.	Name Search. Click on the Name Search button. Type the name in the text field. Click on the magnifying glass icon. Review the results. Click on Select Substance.
 Note: This feature is beneficial for those who want to see the chemical structure before making a decision.
 4.	Enter the [Type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Type). Click on the drop-down arrow and scroll up or down to view all.
 5.	Confirm or change access. 
-*a.	Access to the name is public by default.
-*b.	For proprietary names or to keep the name confidential, click on the padlock Access icon, and click on the PROTECTED checkbox. The padlock icon will become a locked icon. 
+     * a.	Access to the name is public by default.
+     * b.	For proprietary names or to keep the name confidential, click on the padlock Access icon, and click on the PROTECTED checkbox. The padlock icon will become a locked icon. 
 6.	Add a reference. Then, click Save.
-*a.	Click on the Create new (+) button or 
-*b.	Click the Reuse (+) button. Reuse Substance References window appears with a list of previously used references.
+     * a.	Click on the Create new (+) button or 
+     * b.	Click the Reuse (+) button. Reuse Substance References window appears with a list of previously used references.
 7.	Click on the Add Relationships (+) button to add more relationships. Repeat steps 2-6.
 8.	Click on the Validate and Submit button located at the top of the form. Resolve error and warning messages, if any.
 9.	Click on the Submit button.
