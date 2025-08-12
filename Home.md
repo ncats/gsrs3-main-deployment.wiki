@@ -41,6 +41,7 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 * [Authentication and Authorization (SSO) guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/authentication_and_authorization_guide.md)
 * [GSRS 3 docker installation](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/GSRS3_docker_installation.md)
 * [GSRS FrontEnd configuration guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/GSRS-FrontEnd-Configuration-Guide.md)
+* [How to run GSRS Frontend UI in development mode](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-to-run-GSRSFrontend-UI-in-development-mode.md)
 * [Frontend microservice auto-build and options](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-the-frontend-microservice-auto-build-works-and-options.md)
 
 ### Registration
