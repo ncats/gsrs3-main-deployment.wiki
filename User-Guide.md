@@ -689,10 +689,10 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 15.	**Modifications.** Modifications to the protein without sufficient information be captured as Agent modifications. Agent modifications may be updated to structural modifications as more information becomes available.
      * a.	**Agent Modifications.** Click on the  Add Agent Modifications (+)  button to expand the card.
      * * i.	_**Agent Substance**_ – Place the cursor in the Agent Substance text field. Type the name of the substance (e.g., amino acid, group, substituent) that was modified. Names should autofill. Select the substance. If the substance is not available, you will need to register it and return to this field.
-     ** ii. _**Modification Process**_ – Click on the drop-down menu and select the term that best describes the process.
-     ** iii. _**Modification Type**_ – Click on the drop-down menu and select the term that best describes the type.
-     ** iv. _**Modification Role**_ – Click on the drop-down menu and select the term that best describes the role.
-     ** v. _**Amount**_ – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
+     * * ii. _**Modification Process**_ – Click on the drop-down menu and select the term that best describes the process.
+     * * iii. _**Modification Type**_ – Click on the drop-down menu and select the term that best describes the type.
+     * * iv. _**Modification Role**_ – Click on the drop-down menu and select the term that best describes the role.
+     * * v. _**Amount**_ – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
      ** vi. _**Group**_ – More than one agent may be used to modify the protein. If the agent or agents were added in steps or groups, enter a number or letter to indicate the agents or group of agents used in a process.
      ** vii. _**Repeat**_ for additional agent modifications.
      * b.	**Structural Modifications.** Click on the  Add Structural Modifications (+) button to expand the card.
