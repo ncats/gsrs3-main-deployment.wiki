@@ -417,7 +417,7 @@ You can quickly transfer a chemical structure found in GSRS to the structure sea
 
 ***
  
-# Registering substances
+# Registering substance information
 ## Substance registration requirements
 
 The minimal requirements* to complete a registration form are:
@@ -627,12 +627,26 @@ Non-specific stoichiometry indicates that the number of molecules are not explic
 The code is the identifier and is unique within the code system.
 
 # **Substance Registration**
+Instruction for entering the molecular/structural/taxonomy details, physical and chemical properties, composition and specifications are places here according to substance type.
+
 Instructions in progress
+
 ## Chemicals
 
 ## Proteins
+Proteins shall be defined by the final expressed sequence; pre-pro-proteins and pro-proteins are excluded.
+
+1. Check for duplicates. 
+     * i. Determine if the protein exists in GSRS by using the [[Sequence Search](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#sequence-protein-or-nucleic-acid)]. 
+     * ii. Copy the amino acid sequence from a reliable source and paste it into the text box. Click on the clean sequence button.![alt](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image202.png)
+     * iii. Set the Search Identity value to 0.98, Cutoff Type to Global Alignment Match, and Sequence Type to Protein. Click search
+     * iv. Review the results. Continue with registering the protein if it does not exist in GSRS.
+2. 
+
+
 
 ## Polymer
+
 
 ## Nucleic Acid
 
