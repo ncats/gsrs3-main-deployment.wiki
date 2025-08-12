@@ -685,16 +685,16 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 13.	**Disulfide Links.** Go to the Disulfide Links section. Click on the Add Disulfide Links (+) button  . The section will expand.  There are two ways to enter the data shown below. Enter residue pairs one at a time. Click on the Add Disulfide Links (+) button to add additional links.
      * a.	Click on the To* and From* fields drop down menu to reveal available cysteine residues. Enter one pair at a time.
      * b.	Click on the pencil icon   next to the To* and From* fields. A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. You may manually type the residue location in the Sites text field or go directly to the sequence and click on the desired residue.  Select one pair at a time. Click the Save button. 
-14.	**Glycosylation. **Go to the Glycosylation section. Click anywhere in the section to reveal the contents. The Glycosylation Type field is an optional field and based on the controlled vocabulary of your instance. To add C, N, or O glycosylation sites, click on a pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. Enter the Site Range or click on the beginning and end of residue sites where the feature is located. Click the Save button.
+14.	**Glycosylation.** Go to the Glycosylation section. Click anywhere in the section to reveal the contents. The Glycosylation Type field is an optional field and based on the controlled vocabulary of your instance. To add C, N, or O glycosylation sites, click on a pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. Enter the Site Range or click on the beginning and end of residue sites where the feature is located. Click the Save button.
 15.	**Modifications.** Modifications to the protein without sufficient information be captured as Agent modifications. Agent modifications may be updated to structural modifications as more information becomes available.
-     * a.	Agent Modifications. Click on the  Add Agent Modifications (+)  button to expand the card.
-          ** i.	Agent Substance – Place the cursor in the Agent Substance text field. Type the name of the substance (e.g., amino acid, group, substituent) that was modified. Names should autofill. Select the substance. If the substance is not available, you will need to register it and return to this field.
-          ** ii.	Modification Process – Click on the drop-down menu and select the term that best describes the process.
-          ** iii.	Modification Type – Click on the drop-down menu and select the term that best describes the type.
-          ** iv.	Modification Role – Click on the drop-down menu and select the term that best describes the role.
-          ** v.	Amount – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
-          ** vi.	Group – More than one agent may be used to modify the protein. If the agent or agents were added in steps or groups, enter a number or letter to indicate the agents or group of agents used in a process.
-          ** vii.	Repeat for additional agent modifications.
+     * a.	**Agent Modifications.** Click on the  Add Agent Modifications (+)  button to expand the card.
+          ** i.	_**Agent Substance**_ – Place the cursor in the Agent Substance text field. Type the name of the substance (e.g., amino acid, group, substituent) that was modified. Names should autofill. Select the substance. If the substance is not available, you will need to register it and return to this field.
+          ** ii. _**Modification Process**_ – Click on the drop-down menu and select the term that best describes the process.
+          ** iii. _**Modification Type**_ – Click on the drop-down menu and select the term that best describes the type.
+          ** iv. _**Modification Role**_ – Click on the drop-down menu and select the term that best describes the role.
+          ** v.	_**Amount**_ – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
+          ** vi. _**Group**_ – More than one agent may be used to modify the protein. If the agent or agents were added in steps or groups, enter a number or letter to indicate the agents or group of agents used in a process.
+          ** vii. _**Repeat**_ for additional agent modifications.
      * b.	Structural Modifications. Click on the  Add Structural Modifications (+) button to expand the card.
           ** i.	Molecular Fragment – Place the cursor in the Molecular Fragment text field. Type the name of the fragment (e.g., amino acid, group, substituent) that was produced by the post translational modification. For example, (e.g. pidolic acid is the fragment produced by N-terminal pyroglutamate formation). Names should autofill. Select a substance. If the name of the substance is not available, you will need to register it and return to this field.
           ** ii.	Modification Type – Click on the drop-down menu and select the term that best describes the type.
