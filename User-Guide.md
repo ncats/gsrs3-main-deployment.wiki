@@ -626,6 +626,30 @@ Non-specific stoichiometry indicates that the number of molecules are not explic
 ### Code
 The code is the identifier and is unique within the code system.
 
+# **Substance Registration**
+Instructions in progress
+## Chemicals
+
+## Proteins
+
+## Polymer
+
+## Nucleic Acid
+
+## Mixture
+
+## Formulation or Substance Grade (Group 1 Specified Substance)
+
+## Group 2 Specific Substance
+
+## Specifications (Group 3 Specified Substance)
+Monographs | Pharmacopeia | Impurity specifications
+
+## Manufacturing Process and Synthetic Scheme (Part of Group 4 Specific Substance)
+
+
+
+##
 
 
 ***
