@@ -667,12 +667,13 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
      * ii. Copy the amino acid sequence from a reliable source and paste it into the text box. Click on the clean sequence button.![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image202.png)
      * iii. Set the Search Identity value to 0.98, Cutoff Type to Global Alignment Match, and Sequence Type to Protein. Click search
      * iv. Review the results. Continue with registering the protein if it does not exist in GSRS.
-2. **Register a new protein.** Go to the blue navigation pane located at the top of every GSRS page. Click on the Menu icon.
+2. **Register a new protein.** Go to the blue navigation pane located at the top of every GSRS page. 
+3. Click on the Menu icon.
 4. Scroll down to Register
 5. Scroll over to Protein. The protein registration window will open.
 6. Describe the [Definition](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#definitional-references-instructions) and enter the reference, [Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#names), and relevant identifiers (e.g., [Codes](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#codes-ie-identification-id-numbers), [Relationships](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#relationships) using instructions provided in the substance registration requirements section.
 7.	Access level should be set to protected if the sequence information is not public, even if the name and target information are public 
-8.	**Protein Details. **Scroll down to Protein Details section. Click on the drop-down arrow to view the fields. Review the terms listed in Protein Type, Protein SubType, Sequence Origin, and Sequence Type. Select the best terms.
+8.	**Protein Details.** Scroll down to Protein Details section. Click on the drop-down arrow to view the fields. Review the terms listed in Protein Type, Protein SubType, Sequence Origin, and Sequence Type. Select the best terms.
 9. 	**Subunits. **Go to the Subunits section. Click on the Add Subunits (+) button  . The section will expand and reveal a text box. Copy the one-letter-code amino acid sequence of a subunit from a reliable reference. Paste the sequence into the Subunit 1,2,3,_…n_text box. Click the Clean button. Click the Save button. Repeat for additional subunits.
 **NOTES.**
 *** •	Add one subunit at a time. Register the subunits in the order of longest to shortest sequence (i.e., heavy chains then light chains).**
@@ -694,6 +695,30 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 ** v.	Amount – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
 ** vi.	Group – More than one agent may be used to modify the protein. If the agent or agents were added in steps or groups, enter a number or letter to indicate the agents or group of agents used in a process.
 ** vii.	Repeat for additional agent modifications.
+* b.	Structural Modifications. Click on the  Add Structural Modifications (+) button to expand the card.
+** i.	Molecular Fragment – Place the cursor in the Molecular Fragment text field. Type the name of the fragment (e.g., amino acid, group, substituent) that was produced by the post translational modification. For example, (e.g. pidolic acid is the fragment produced by N-terminal pyroglutamate formation). Names should autofill. Select a substance. If the name of the substance is not available, you will need to register it and return to this field.
+** ii.	Modification Type – Click on the drop-down menu and select the term that best describes the type.
+*** 1.	Moiety: Use moiety modification for salts or solvates
+*** 2.	Ligand Binding or Metal Binding: Use to describe chelates, metal binding sites
+** iii.	Sites – Click on the pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. You may manually type the residue location in the Sites text field or go directly to the sequence and click on the desired residue.  Select one pair at a time. Click the Save button. 
+** iv.	Extent – Select partial or complete. 
+**     _**Note: If the extent is partial, enter the amount of modification. **_
+** v.	Amount - Click on the pencil icon  .  An “Edit Parameter” window will pop up. Enter the amount and click Save.
+** vi.	Location – Click on the drop-down menu and  select the best term
+**     _**Note: If the modification is RESIDUE-SPECIFIC, the Sites field will disappear. **_
+** vii.	Residue Modified - Selected the amino acid that was modified.
+** viii.	Group – If needed, enter a number or letter to indicate order of modification or group of modifications.
+** ix.	Repeat for additional modifications
+* c.	Physical Modifications use a process to change the state of matter or grade of the protein. 
+** i.	Modification Role - Click on the drop-down menu and select the term that best describes the role of the process.
+** ii.	Parameters - Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
+** iii.	Group – If needed, enter a number or letter to indicate order of modification or group of modifications.
+** iv.	Repeat for additional modifications
+16.	 Click Validate for Submission. Review and address all warning messages and error messages. Warning messages may be dismissed if the entry was intentional. Errors must be addressed.
+17.	If there are no issues with your submission, the message will appear at the top stating, “Substance is Valid. Would you like to submit?” 
+18.	  Click the Submit icon if you are satisfied with your submission. You may also click the cancel button if you need more time.
+19.	A confirmation message stating, “Submission Success” and “Substance was submitted successfully” will appear if the system created a record. Three additional options will appear. You may: Continue editing the record, Go to Browse page, or View substance. You can always go back and edit the record at a later time.
+
 
 
 
