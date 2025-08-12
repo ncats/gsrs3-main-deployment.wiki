@@ -662,7 +662,7 @@ Instructions in progress
 ## Proteins
 Proteins shall be defined by the final expressed sequence; pre-pro-proteins and pro-proteins are excluded.
 
-1. **Check for duplicates. **
+1. **Check for duplicates.**
      * i. Determine if the protein exists in GSRS by using the [Sequence Search](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#sequence-protein-or-nucleic-acid). 
      * ii. Copy the amino acid sequence from a reliable source and paste it into the text box. Click on the clean sequence button.![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image202.png)
      * iii. Set the Search Identity value to 0.98, Cutoff Type to Global Alignment Match, and Sequence Type to Protein. Click search
@@ -675,10 +675,10 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 7.	Access level should be set to protected if the sequence information is not public, even if the name and target information are public 
 8.	**Protein Details.** Scroll down to Protein Details section. Click on the drop-down arrow to view the fields. Review the terms listed in Protein Type, Protein SubType, Sequence Origin, and Sequence Type. Select the best terms.
 9. 	**Subunits.** Go to the Subunits section. Click on the Add Subunits (+) button  . The section will expand and reveal a text box. Copy the one-letter-code amino acid sequence of a subunit from a reliable reference. Paste the sequence into the Subunit 1,2,3,_…n_text box. Click the Clean button. Click the Save button. Repeat for additional subunits.
-     * **NOTES**
-     *      Add one subunit at a time. Register the subunits in the order of longest to shortest sequence (i.e., heavy chains then light chains).
-     *      Exclude pre-protein sequences. Either methionine (M) or N-formylmethionine (fMet) are the first amino acids incorporated into new proteins, depending on the organism, during translation. However, they are not always the first amino acids in mature protein since they could be removed after translation.
-     *      For recombinant, bispecific proteins, it is possible for the light chain to be heavier than the heavier chain. In these cases, register the heavy chain and then the light chain as pairs. See [REOZALIMAB](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/f9786d2f-2bf2-4314-94e8-be904e8b408b).
+     **NOTES**
+     * Add one subunit at a time. Register the subunits in the order of longest to shortest sequence (i.e., heavy chains then light chains).
+     * Exclude pre-protein sequences. Either methionine (M) or N-formylmethionine (fMet) are the first amino acids incorporated into new proteins, depending on the organism, during translation. However, they are not always the first amino acids in mature protein since they could be removed after translation.
+     * For recombinant, bispecific proteins, it is possible for the light chain to be heavier than the heavier chain. In these cases, register the heavy chain and then the light chain as pairs. See [REOZALIMAB](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/f9786d2f-2bf2-4314-94e8-be904e8b408b).
 10.	**Regions of Interest.** Click on the Add Feature (+) button  . An “Add / Modify Feature” window will pop-up. Add the name of the feature, which will be displayed when users browse or query GSRS. Enter the Site Range or click on the beginning and end of residue sites where the feature is located. Click the Save button. The site will be highlighted. A pop-up message stating, “Feature added under “Properties” will appear. Click OK.
 11.	**Other Links.** Go to the Other Links section. Click on the Add Other Links (+) button  . The section will expand and reveal the Sequence Type field. Click on the drop down menu icon and select the linkage type that best describes the sequence. Next to the Sequence Type field is the link field to indicate the location of the site.  Click on the pencil icon  . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. Enter the Site Range or click on the beginning and end of residue sites where the feature is located. Click the Save button. Repeat for additional links.
 12.	**Glycosylation.** Go to the Glycosylation section. Click anywhere in the section to reveal the contents. The Glycosylation Type field is an optional field and based on the controlled vocabulary of your instance. To add C, N, or O glycosylation sites, click on the pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. Enter the Site Range or click on the beginning and end of residue sites where the feature is located. Click the Save button.
