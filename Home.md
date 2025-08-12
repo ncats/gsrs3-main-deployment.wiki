@@ -22,8 +22,6 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 ### Administration
 * [Architecture Overview](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/GSRS_architecture_overview.md)
 * [Server setup guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/public_example_instructions_to_install_%26_configure_Tomcat_pull_%26_build_the_code_deploy_configure_and_test_GSRSv3.0.md)
-<!--
-* How configuration works guide -->
 * :file_folder:[Create GSRS Data Manager/Admin Level Users](https://github.com/ncats/gsrs3-main-deployment/blob/9ada38173a811cd8b39c97f41583809b7f45f7f1/docs/GSRS%20Data%20Management%20and%20Admin%20Module.docx)
 <!--
 * How to do admin tasks in the REST API -->
@@ -37,7 +35,8 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 
 ### Deployment/Installation
 * [Basic Installation and deployment manual](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/public_example_instructions_to_install_%26_configure_Tomcat_pull_%26_build_the_code_deploy_configure_and_test_GSRSv3.0.md)
-* [How configuration works guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-configuration-works.md)
+* [How configuration works guide 3.1.2 and later](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-configuration-works-3.1.2.md)
+* [How configuration works guide 3.1.1 and earlier](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-configuration-works.md)
 * :file_folder:[Configuration file changes from 2.x to 3.x.docx](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/upgrade%20and%20migration/Configuration%20file%20changes%20from%202.x%20to%203.x.docx)
 * [Authentication and Authorization (SSO) guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/authentication_and_authorization_guide.md)
 * [GSRS 3 docker installation](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/GSRS3_docker_installation.md)
