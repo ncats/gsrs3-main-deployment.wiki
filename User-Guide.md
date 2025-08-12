@@ -626,6 +626,32 @@ Non-specific stoichiometry indicates that the number of molecules are not explic
 ### Code
 The code is the identifier and is unique within the code system.
 
+# Relationships
+The section accommodates multiple relationships.  By default, the section is collapsed but can be expanded to view more relationships.  When relationships are added, the inverse relationship is added to the related substance record most of the time.
+
+1.	Scroll down the form to the Relationships section.
+2.	Click on Add Relationships (+) button.
+3.	Enter the Related Substance. This can be done three ways:
+*a.	Type directly into the text field. GSRS will suggest substances as you write. You may also scroll up or down the list to view suggestions. Click on the correct substance. Then, click on the magnifying glass. 
+*b.	Structure Search. Click on the Structure Search button. Use the chemical drawing tool to draw the structure. Click Search. Review the results. Click on Select Substance. If the substance you are looking for is not available, click on “Seed new registration with structure” which will open a registration form in a new window. Refer to the [Registration](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Minimum_substance_registration) chapter for instructions.
+*c.	Name Search. Click on the Name Search button. Type the name in the text field. Click on the magnifying glass icon. Review the results. Click on Select Substance.
+Note: This feature is beneficial for those who want to see the chemical structure before making a decision.
+4.	Enter the [Type](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide/_edit#_Type). Click on the drop-down arrow and scroll up or down to view all.
+5.	Confirm or change access. 
+*a.	Access to the name is public by default.
+*b.	For proprietary names or to keep the name confidential, click on the padlock Access icon, and click on the PROTECTED checkbox. The padlock icon will become a locked icon. 
+6.	Add a reference. Then, click Save.
+*a.	Click on the Create new (+) button or 
+*b.	Click the Reuse (+) button. Reuse Substance References window appears with a list of previously used references.
+7.	Click on the Add Relationships (+) button to add more relationships. Repeat steps 2-6.
+8.	Click on the Validate and Submit button located at the top of the form. Resolve error and warning messages, if any.
+9.	Click on the Submit button.
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image146.jpg)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image148.jpg)
+
+
+***
+
 # **Substance Registration**
 Instruction for entering the molecular/structural/taxonomy details, physical and chemical properties, composition and specifications are places here according to substance type.
 
@@ -638,10 +664,16 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 
 1. Check for duplicates. 
      * i. Determine if the protein exists in GSRS by using the [Sequence Search](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#sequence-protein-or-nucleic-acid). 
-     * ii. Copy the amino acid sequence from a reliable source and paste it into the text box. Click on the clean sequence button.![alt](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image202.png)
+     * ii. Copy the amino acid sequence from a reliable source and paste it into the text box. Click on the clean sequence button.![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image202.png)
      * iii. Set the Search Identity value to 0.98, Cutoff Type to Global Alignment Match, and Sequence Type to Protein. Click search
      * iv. Review the results. Continue with registering the protein if it does not exist in GSRS.
-2. 
+2. **Register a new protein.** Go to the blue navigation pane located at the top of every GSRS page. Click on the Menu icon.
+4. Scroll down to Register
+5. Scroll over to Protein. The protein registration window will open.
+6.Describe the [Definition](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#definitional-references-instructions) and enter the reference, [Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#names), and relevant identifiers (e.g., [Codes](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#codes-ie-identification-id-numbers), [Relationships]()) using instructions provided in the substance registration requirements section.
+7.	Access level should be set to protected if the sequence information is not public, even if the name and target information are public 
+8.	Protein Details. Scroll down to Protein Details section. Click on the drop-down arrow to view the fields. Review the terms listed in Protein Type, Protein SubType, Sequence Origin, and Sequence Type. Select the best terms.
+
 
 
 
