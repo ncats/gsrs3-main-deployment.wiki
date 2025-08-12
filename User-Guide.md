@@ -688,32 +688,31 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 14.	**Glycosylation.** Go to the Glycosylation section. Click anywhere in the section to reveal the contents. The Glycosylation Type field is an optional field and based on the controlled vocabulary of your instance. To add C, N, or O glycosylation sites, click on a pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. Enter the Site Range or click on the beginning and end of residue sites where the feature is located. Click the Save button.
 15.	**Modifications.** Modifications to the protein without sufficient information be captured as Agent modifications. Agent modifications may be updated to structural modifications as more information becomes available.
      * a.	**Agent Modifications.** Click on the  Add Agent Modifications (+)  button to expand the card.
-          ** i.	_**Agent Substance**_ – Place the cursor in the Agent Substance text field. Type the name of the substance (e.g., amino acid, group, substituent) that was modified. Names should autofill. Select the substance. If the substance is not available, you will need to register it and return to this field.
-          ** ii. _**Modification Process**_ – Click on the drop-down menu and select the term that best describes the process.
-          ** iii. _**Modification Type**_ – Click on the drop-down menu and select the term that best describes the type.
-          ** iv. _**Modification Role**_ – Click on the drop-down menu and select the term that best describes the role.
-          ** v.	_**Amount**_ – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
-          ** vi. _**Group**_ – More than one agent may be used to modify the protein. If the agent or agents were added in steps or groups, enter a number or letter to indicate the agents or group of agents used in a process.
-          ** vii. _**Repeat**_ for additional agent modifications.
-     * b.	Structural Modifications. Click on the  Add Structural Modifications (+) button to expand the card.
-          ** i.	Molecular Fragment – Place the cursor in the Molecular Fragment text field. Type the name of the fragment (e.g., amino acid, group, substituent) that was produced by the post translational modification. For example, (e.g. pidolic acid is the fragment produced by N-terminal pyroglutamate formation). Names should autofill. Select a substance. If the name of the substance is not available, you will need to register it and return to this field.
-          ** ii.	Modification Type – Click on the drop-down menu and select the term that best describes the type.
-                    *** 1.	Moiety: Use moiety modification for salts or solvates
-                    *** 2.	Ligand Binding or Metal Binding: Use to describe chelates, metal binding sites
-          ** iii.	Sites – Click on the pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. You may manually type the residue location in the Sites text field or go directly to the sequence and click on the desired residue.  Select one pair at a time. Click the Save button. 
-          ** iv.	Extent – Select partial or complete. 
-                    **     _**Note: If the extent is partial, enter the amount of modification. **_
-          ** v.	Amount - Click on the pencil icon  .  An “Edit Parameter” window will pop up. Enter the amount and click Save.
-          ** vi.	Location – Click on the drop-down menu and  select the best term
-                    **     _**Note: If the modification is RESIDUE-SPECIFIC, the Sites field will disappear. **_
-          ** vii.	Residue Modified - Selected the amino acid that was modified.
-          ** viii.	Group – If needed, enter a number or letter to indicate order of modification or group of modifications.
-          ** ix.	Repeat for additional modifications
-     * c.	Physical Modifications use a process to change the state of matter or grade of the protein. 
-          ** i.	Modification Role - Click on the drop-down menu and select the term that best describes the role of the process.
-          ** ii.	Parameters - Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
-          ** iii.	Group – If needed, enter a number or letter to indicate order of modification or group of modifications.
-          ** iv.	Repeat for additional modifications
+     ** i.	_**Agent Substance**_ – Place the cursor in the Agent Substance text field. Type the name of the substance (e.g., amino acid, group, substituent) that was modified. Names should autofill. Select the substance. If the substance is not available, you will need to register it and return to this field.
+     ** ii. _**Modification Process**_ – Click on the drop-down menu and select the term that best describes the process.
+     ** iii. _**Modification Type**_ – Click on the drop-down menu and select the term that best describes the type.
+     ** iv. _**Modification Role**_ – Click on the drop-down menu and select the term that best describes the role.
+     ** v. _**Amount**_ – Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
+     ** vi. _**Group**_ – More than one agent may be used to modify the protein. If the agent or agents were added in steps or groups, enter a number or letter to indicate the agents or group of agents used in a process.
+     ** vii. _**Repeat**_ for additional agent modifications.
+     * b.	**Structural Modifications.** Click on the  Add Structural Modifications (+) button to expand the card.
+     ** i.	_**Molecular Fragment**_ – Place the cursor in the Molecular Fragment text field. Type the name of the fragment (e.g., amino acid, group, substituent) that was produced by the post translational modification. For example, (e.g. pidolic acid is the fragment produced by N-terminal pyroglutamate formation). Names should autofill. Select a substance. If the name of the substance is not available, you will need to register it and return to this field.
+     ** ii.	_**Modification Type**_ – Click on the drop-down menu and select the term that best describes the type.
+     *** 1.	_**Moiety:**_ Use moiety modification for salts or solvates
+     *** 2.	_**Ligand Binding or Metal Binding:**_ Use to describe chelates, metal binding sites
+     ** iii.	**Sites** – Click on the pencil icon   . A “Select Sites” window listing the subunit(s) and sequence(s) will pop-up. You may manually type the residue location in the Sites text field or go directly to the sequence and click on the desired residue.  Select one pair at a time. Click the Save button.
+     ** iv.	_**Extent**_ – Select partial or complete. _**Note: If the extent is partial, enter the amount of modification.**_
+     ** v.	_**Amount**_ - Click on the pencil icon  .  An “Edit Parameter” window will pop up. Enter the amount and click Save.
+     ** vi.	_**Location**_ – Click on the drop-down menu and  select the best term
+                    Note: If the modification is RESIDUE-SPECIFIC, the Sites field will disappear.
+     ** vii.	_**Residue Modified**_ - Selected the amino acid that was modified.
+     ** viii.	_**Group**_ – If needed, enter a number or letter to indicate order of modification or group of modifications.
+     ** ix.	Repeat for additional modifications
+     * c.	Physical Modifications use a process to change the state of matter or grade of the protein.
+** i.	Modification Role - Click on the drop-down menu and select the term that best describes the role of the process.
+** ii.	Parameters - Click on the plus-sign icon ( ). An Add Parameter window will pop-up. Enter the amount parameters and click Save.
+** iii.	Group – If needed, enter a number or letter to indicate order of modification or group of modifications.
+** iv.	Repeat for additional modifications
 16.	 Click Validate for Submission. Review and address all warning messages and error messages. Warning messages may be dismissed if the entry was intentional. Errors must be addressed.
 17.	If there are no issues with your submission, the message will appear at the top stating, “Substance is Valid. Would you like to submit?” 
 18.	  Click the Submit icon if you are satisfied with your submission. You may also click the cancel button if you need more time.
