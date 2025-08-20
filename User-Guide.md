@@ -676,7 +676,7 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 7.	Access level should be set to protected if the sequence information is not public, even if the name and target information are public 
 8.	**Protein Details.** Scroll down to Protein Details section. Click on the drop-down arrow to view the fields. Review the terms listed in Protein Type, Protein SubType, Sequence Origin, and Sequence Type. Select the best terms.
 9. 	**Subunits.** Go to the Subunits section. Click on the Add Subunits (+) button  . The section will expand and reveal a text box. Copy the one-letter-code amino acid sequence of a subunit from a reliable reference. Paste the sequence into the Subunit 1,2,3,_…n_text box. Click the Clean button. Click the Save button. Repeat for additional subunits.
-     **NOTES**
+     * **NOTES**
      * Add one subunit at a time. Register the subunits in the order of longest to shortest sequence (i.e., heavy chains then light chains).
      * Exclude pre-protein sequences. Either methionine (M) or N-formylmethionine (fMet) are the first amino acids incorporated into new proteins, depending on the organism, during translation. However, they are not always the first amino acids in mature protein since they could be removed after translation.
      * For recombinant, bispecific proteins, it is possible for the light chain to be heavier than the heavier chain. In these cases, register the heavy chain and then the light chain as pairs. See [REOZALIMAB](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/f9786d2f-2bf2-4314-94e8-be904e8b408b).
