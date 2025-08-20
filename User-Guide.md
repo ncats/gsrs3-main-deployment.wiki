@@ -743,7 +743,68 @@ Proteins shall be defined by the final expressed sequence; pre-pro-proteins and 
 
 
 ## Polymer
+Polymers shall refer to materials that are polydisperse and contain structural repeat units. This model applies only to organic polymers not made of amino acids or no nucleic acids. Inorganic polymers or polymers held together by ionic bonds, such as minerals are defined elsewhere.  
+See Examples: [PHENYL METHICONE (500 CST)](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/02f7ec29-e245-4192-86b0-8eda7ccf1f42) and [POLYQUATERNIUM-67 (400 CPS; 2.0-2.2 N%)](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/f6464372-6161-475d-8a4b-404cb60ed2cd)
+1.	**Before you begin: Determine if the polymer is a duplicate before registering.** 
+	* a.	First, [search by the name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#search-by-text) of the main polymeric chain (parent substance) and monomer(s). Also search by synonyms. Make a note of the records, because the name of the monomer is a required field.
+	* b.	Then, **search by structure** using parts of the polymer or repeat unit. Go to the [Structure Search](https://gsrs.ncats.nih.gov/ginas/app/beta/structure-search) option, draw or import----parts of polymer or repeat unit, set search type to **Similarity**, and click **search**. Make a note of the records. 
+	* c.	Register the main polymeric chain and monomer if no results return. 
+2.	Go to the blue navigation pane located at the top of every GSRS page.
+3.	  Click on the Menu icon.
+4.	Scroll down to Register.
+5.	Scroll over to Polymer. The polymer registration window will open.
+6.	Enter the [Definition](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#definitional-references-instructions), [Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#names), and relevant identifiers (e.g., codes, relationships) using instructions provided in the [substance registration requirements](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#substance-registration-requirements) section.
+7.	**Polymer Classification**. Scroll down to Polymer Classification section. Click anywhere in the section to expand it.  If available, document the characteristics of the polymer using the fields (Polymer Class, Polymer Subclass, Source Type, Polymer Geometry). Click on the drop-down arrow to view prepopulated choices.
+8.	**Parent Substance**. Type the name of the polymeric parent substance (name of main chain) to reveal available options. If not available and needed, you may register it. Leave blank if not applicable.
+9.	**Monomers**. Scroll down to Monomers section. Click on the Add Monomers (+) button. 
+	* a.	**Monomer Substance**. Start typing the name of the monomer to reveal available substances. If not listed, you will have to register it. 
+	* b.	**Monomer Type**. Click on the drop-down arrow to view prepopulated choices.
+	* c.	**Defining** ( ). The “Defining” indicator is used for designating a property as one that is unique to this particular polymer.  
+10.	Describe the amount of repeating units present. 
+	* a.	Amount. Click on the plus sign next the word amount  . A parameters window will open. Click on the Type drop down menu to view prepopulated choices. The amount type should be Mol Ratio or Weight Ratio. Enter the amount and units. Click Save.
+		* * i.	The amount parameters could be the average amount, low/high range, or low/high limit. 
+		* * ii.	**Units**. The units should be per polymer for homopolymers and no units for copolymers. Note that ratios do not have units. 
+For example, indicate how many repeat units per polymer for homopolymers. In the case of a copolymer of two monomers, the ratio is monomer_1:monomer_2.
+Other types may be selected. Be sure to select correct units, if applicable.
+	* b.	Defining ( ). The “Defining” indicator is used for designating a property as one that is unique to this particular polymer.  
+11.	Idealized Structure – Only polymers with a known chemical structure with defined ends, attachment points, and repeating units will receive a UNII. Use the chemical drawing window and tools to create the primary structure of the polymer. Click on Generate SRUs button   when finished. This will populate the Structural Units section.
+	* a.	You may use representative chain structure. 
+	* b.	Place repeat units in brackets. For consistency, label structure repeating unit (SRU) subscripts consecutively using uppercase alphabet letters, A, B, C, … Z. 
+	* c.	Use free sites to show the possible sites of substitution and pendant groups (are any group or substituent on the repeat unit). To create free sites:
+		* * i.	 Bring the cursor to the site. Do not select or click on it. The site should become <font color="green">**bright, lime green.**</font> 
+		* * ii.	Use the keyboard and hold Shift and * together. If needed, draw the pendant group with a free site in the window and add brackets.
+Note: It may be easier to draw the structure in your own preferred chemical drawing tool and [import the structure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#import-structure). The idealized chemical structure should have the components list below defined. 
+12.	**Structural Units** – Automatically populates based inputted information from Idealize Structure section after clicking Generate SRUs. Edit the fields if needed.
+	* a.	SRU Type. This field is autogenerated. It indicates that the specified chemical feature of the polymer is an end group, fragment, moiety, or SRU:Head-to-tail group. Confirm that it is correct. Click on the drop-down menu to change.
+	* b.	Label. For consistency, label SRU subscripts consecutively using uppercase alphabet letters: A, B, C, … Z.
+	* c.	Attachment count – Autogenerated. Can not change.
+	* d.	Amount - Click on the plus sign next the word amount  . A parameters window will open. Set the type, units, and amount. Click Save.
+		* * i.	DEGREE OF POLYMERIZATION for structural repeat units and Units = PER POLYMER
+		* * ii.	DEGREE OF SUBSTITUTION for substituents/pendant groups and Units = PER REPEAT UNIT
+		* * iii.	Amount could be the average amount, low/high range, or low/high limit. 
+	* e.	Connectivity - Automatically populates. 
+The syntax is written as Label_SRUHead-Label_SRUTail and delimited by a semi-colon [;]. For example, 
+	A_R1-A_R2; means:
+		A is the label,
+		R1 is the Head connection point,
+		R2 is the Tail connection point,
+		and R1 connects to R2.
+13.	For Agent, Structural, and Physical Modifications – See Protein Registration Instructions for Modifications. 
+**Note**: There are cases where the polymer is post-modified in a manufacturing process and thus, creates a unique polymer. Capture this information here. [SUCCINOGLYCAN (AGROBACTERIUM TUMEFACIENS)](https://gsrs.ncats.nih.gov/ginas/app/ui/substances/674ece6d-147e-4fa1-93b9-bfe021acd443) is an example an organism synthesizes the polymer and then it further processed using a purification step. 
+14.	**Properties** – Add physical and chemical properties to help distinguish this polymer from another. Click on the Add Properties (+) button to expand the section. Usually, the average molecular weight is added. 
+	* a.	**Name** – Click on the drop down menu and select a property term.
+	* b.	**Property Type** – Click on the drop down menu and select the type of property. Common types are physical, chemical, and biological.
+	* c.	**Defining** - Use the  Defining ( ) check box to indicate the property is unique to this particular polymer.  
+	* d.	**Reference Substance**
+	* e.	**Parameters** – Parameters are the conditions (e.g., temperature, pressure) at which the property was measured. Leave blank if not available. Click on the plus-sign icon (+). An Add Parameter window will pop-up. Enter the amount and click Save.
+	* f.	Amount. Enter the value of the property. Click on the Type drop down menu to view prepopulated choices. The amount type should be Mol Ratio or Weight Ratio. Enter the amount and units. Click Save.
+		* i.	The amount parameters could be the average amount, low/high range, or low/high limit. 
+		* ii.	Units. The units should be per polymer for homopolymers and no units for copolymers. **Note that ratios do not have units.**
 
+15.	 **VALIDATE FOR SUBMISSION**. Click **Validate for Submission**. Review and address all warning messages and error messages. Warning messages may be dismissed if the entry was intentional. Errors must be addressed.
+16.	If there are no issues with your submission, the message will appear at the top stating, “Substance is Valid. Would you like to submit?” 
+17.	 **SUBMIT**. Click the Submit icon if you are satisfied with your submission. You may also click the cancel button if you need more time.
+18.	A confirmation message stating, “Submission Success” and “Substance was submitted successfully” will appear if the system created a record. Three additional options will appear. You may: Continue editing the record, Go to Browse page, or View substance. You can always go back and edit the record at a later time.
 
 ## Nucleic Acid
 
