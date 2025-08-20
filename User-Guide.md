@@ -656,9 +656,27 @@ Note: This feature is beneficial for those who want to see the chemical structur
 # **Substance Registration**
 Instruction for entering the molecular/structural/taxonomy details, physical and chemical properties, composition and specifications are places here according to substance type.
 
-Instructions in progress
+**Instructions in progress**
 
 ## Chemicals
+
+A chemical is a small molecule or substance that is defined by atoms and bonds. Moreover, the chemical definition should contain as much known information as possible about stereochemistry, configurations, optical activity, and molar ratio. This is to ensure that you are accurately describing the chemical included in your submission.
+
+1.	Determine if the chemical exists in GSRS. Search by [chemical](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#chemicals). Register the chemical if no results return.
+2.	Go to the blue navigation pane located at the top of every GSRS page.
+3.	  Click on the Menu icon.
+4.	Scroll down to Register.
+5.	Scroll over to Chemical. The chemical registration window will open.
+6.	Enter the [Definition](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#definitional-references-instructions), [Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#names), and relevant identifiers (e.g., codes, relationships) using instructions provided in the substance registration requirements section.
+7.	Scroll down to Structure section. Click on the drop-down arrow to reveal the default JS Draw tool. The Ketcher drawing tool is also available. Access by clicking on the Toggle Editor to Ketcher hyperlink located above the upper-right corner of the JS Draw window.
+8.	Use the chemical drawing tools to draw or import a chemical structure in the structure search window.  If needed, see previous instructions on how to [Draw Structure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#draw-structure), [Get Structure from Name](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#get-structure-from-name), [Load Image](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#load-image), [Import structure](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#import-structure), [Import molfile or SMILES file](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#import-molfile-or-smiles-file).
+9.	The molecular weight, stereochemistry, and optical activity will automatically populate. Verify that the values match that of the source.  Update structure if needed.
+10.	 **CHECK FOR DUPLICATES.** Click on the Check for duplicates icon. Review and address potential duplicates and warning messages. A green Success icon ( ) and message stating, “Structure is unique” will appear if there are no issues with the structure.
+11.	**VALIDATE FOR SUBMISSION.** Click **Validate for Submission**. Review and address all warning messages and error messages. Warning messages may be dismissed if the entry was intentional. Errors must be addressed.
+12.	If there are no issues with your submission, the message will appear at the top stating, “Substance is Valid. Would you like to submit?” 
+13.	**SUBMIT.**  Click the **Submit** icon if you are satisfied with your submission. You may also click the cancel button if you need more time.
+14.	A confirmation message stating, “Submission Success” and “Substance was submitted successfully” will appear if the system created a record. Three additional options will appear. You may: Continue editing the record, Go to Browse page, or View substance. You can always go back and edit the record at a later time.
+
 
 ## Proteins
 Proteins shall be defined by the final expressed sequence; pre-pro-proteins and pro-proteins are excluded.
