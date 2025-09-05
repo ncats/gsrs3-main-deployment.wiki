@@ -53,7 +53,7 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 * [Authentication and Authorization (SSO) guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/authentication_and_authorization_guide.md)
 * [Installation of Additional Entity services guide](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/installation-of-additional-microservices-guide.md)
 * GSRS Extensions
-    * [GSRS Extensions List](https://github.com/ncats/gsrs3-main-deployment/blob/1d9e95e3c88dd0f9ec6ae371aaa00c3432bc42f2/docs/GSRS_Extensions_and_Plubgins.md)
+    * [GSRS Extensions List](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/GSRS_Extensions_and_Plubgins.md)
     * [How To Write an Entity Processor](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/How%20To%20Write%20an%20Entity%20Processor.md) 
     * [How To Write an Index Value Maker](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/How%20To%20Write%20an%20Index%20Value%20Maker.md) 
 * [Guide for building the front end](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-the-frontend-microservice-auto-build-works-and-options.md)
