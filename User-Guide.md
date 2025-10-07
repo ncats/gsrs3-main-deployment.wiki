@@ -392,11 +392,10 @@ There are few ways to access Advanced Search:
 ![image](https://github.com/user-attachments/assets/1e92d78f-5765-4aeb-9c5b-c2842226cb79)
 
 ## Bulk Search
-Bulk Search allows you to search Identifiers fields and substances
-There are few ways to access Advanced Search:
-* Click on the Menu bar next to the Global Search bar, select Advanced Search
-* From the top Navigation bar, scroll down to Search, then select Advanced Search
-* Quick Links menu left pane, select Advanced Search 
+Bulk Search - Enter more than one query by UNIIs, names, identifiers, and/or InChI Key
+There are few ways to access Bulk Search:
+* From the top Navigation bar, scroll down to Search, then select Bulk Search
+* The permanent URL is: https://gsrs.ncats.nih.gov/ginas/app/ui/bulk-search.
 
 ![image](https://github.com/user-attachments/assets/a1bed5a2-6486-457d-8359-c6af3f249de6)
 
