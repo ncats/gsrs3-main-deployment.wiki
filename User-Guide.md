@@ -668,8 +668,11 @@ New impurities are usually registered long after the active ingredient becomes a
 
 ### Use this table to as a guide to properly map the relationship
 | If Substance is…     | Then, Type is…            |
+|----------------------|---------------------------|
 | Active ingredient    |Parent       --> Impurity  |
+|----------------------|---------------------------|
 | Salt, solvate        |Salt/solvate --> Parent    |
+|----------------------|---------------------------|
 | Hydrate              |Solvate      --> Anhydrous |
 ***
 
