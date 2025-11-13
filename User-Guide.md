@@ -529,7 +529,7 @@ The jurisdiction indicates the language of origin or the country, region, territ
 
 ### Types of Names
 **Examples of types of names and format**
-![image](https://github.com/user-attachments/assets/eaed4bd7-6b35-4b54-a119-735fd106ea57)
+![image](https://github.com/ncats/gsrs3-main-deployment/tree/main/docs/images/user_guide_Folder/typesNamesFormat.png)
 #### Official name
 An official name is designated by an organization or governing body such as INN, USAN, JP, etc. The format is proper case (i.e., First Letter of All Words Capitalized). The [language](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#languages), [domain](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#domains)and [jurisdiction](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#jurisdiction) should be added too, especially when the name is not in English (e.g., The drug name is 艾瑞利, the language is Chinese, the jurisdiction is China). It is inferred that the language is English and the jurisdiction is the United States if these fields are left blank. The United States may also be used as the jurisdiction when the name is used globally. 
 **Instructions**
