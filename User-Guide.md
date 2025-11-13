@@ -573,9 +573,9 @@ Common names are names used globally to refer to a substance. It is usually shor
 The systematic name of a chemical is derived directly from the molecular structure using rules, such as an International Union of Pure and Applied Chemistry (IUPAC) name. Likewise, the chemical structure can be created from the name. The systematic name should be formatted using sentence case (e.g., 2-Propanol).
 ### Source tag
 Source tags are added to names to enable rapid data retrieval. They are also used for naming conventions that use special cases and/or indicate the name was given by an organization (e.g., iloprost [INN]). Use square brackets and upper case (i.e., Name [SOURCE TAG]) when referencing with source tags (e.g., [USP], [EP], [WHO-DD], [INCI], [EP IMPURITY]). This enables the standardizer to identify the source tags at the end of names, which are used for indexing. Must be at the end and a space before the open bracket.
-
-![image](https://github.com/user-attachments/assets/981e30d2-2ffb-4516-971b-839c4e2a8a0c)
 **Example of naming organizations, format, source tag, and example**
+![image](https://github.com/user-attachments/assets/981e30d2-2ffb-4516-971b-839c4e2a8a0c)
+
 
 
 ***
@@ -599,7 +599,7 @@ The Codes section accommodates multiple codes. By default, the section is collap
 9.	Click on the Validate and Submit button located at the top of the form. Resolve error and warning messages, if any.
 10.	Click on the Submit button.
 
-![image](https://github.com/user-attachments/assets/daafc42d-3898-45f5-a7bf-6703fc419e46)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image144.jpg)
 
 ### Optional fields
 Instructions Pending
@@ -619,6 +619,7 @@ Non-specific stereochemistry indicates that there are chiral centers of the chem
 #### Non-specific stoichiometry
 Non-specific stoichiometry indicates that the number of molecules are not explicitly stated.
 #### Concept
+
 #### Generic (Family)
 #### Major component structure/sequence
 #### No Structure given
@@ -848,6 +849,8 @@ Monographs | Pharmacopeia | Impurity specifications
 
 ## Manufacturing Process and Synthetic Scheme (Part of Group 4 Specific Substance)
 
+## Concept
+Concepts are real substances that currently have an incomplete definition. The scientific definition may be incomplete because the molecular details are proprietary or there the substance has not been fully characterized. Concepts may be upgraded to a record and assigned a UNII at a later time.
 
 
 ##
