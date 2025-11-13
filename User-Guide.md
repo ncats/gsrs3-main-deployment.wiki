@@ -675,9 +675,11 @@ New impurities are usually registered long after the active ingredient becomes a
 |----------------------|---------------------------|
 | Hydrate              |Solvate      --> Anhydrous |
 ***
+### Examples of the relationship between select active ingredient, impurity, and salt/solvate
+![[image](https://gsrs.ncats.nih.gov/ginas/app/beta/substances/63f538c5-e639-4ea6-8d99-0fd02f87c99a)](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/impurityRelationshipAI_imp_saltsolvate.png)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/impurityRelationshipAI_imp_saltsolvateII.png)
 
-
-
+For example, the active ingredient (e.g., [Brivaracetam](https://gsrs.ncats.nih.gov/ginas/app/beta/substances/63f538c5-e639-4ea6-8d99-0fd02f87c99a)) should ONLY map to the moiety (the single molecular structure) of the impurity. The salt/solvate (e.g., [2-Aminobutanamide hydrochloride, (R)-](https://gsrs.ncats.nih.gov/ginas/app/beta/substances/33c37164-39e5-4416-aece-c237c8b9cfea)) should be registered as well and linked to the moiety.
 ***
 
 # **Substance Registration**
