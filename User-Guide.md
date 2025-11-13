@@ -851,9 +851,9 @@ Monographs | Pharmacopeia | Impurity specifications
 
 ## Concept
 A Concept is a substance-like entity in the FDA system that either represents either:
-•	a real substance with insufficient information for full definition,
-•	a grouping term for related substances that may be promoted to specific substance records later, or
-•	useful conceptual placeholder for substance-like ideas that cannot or will not ever have a complete chemical definition but serve important regulatory or indexing purposes.
+* a real substance with insufficient information for full definition,
+* a grouping term for related substances that may be promoted to specific substance records later, or
+* useful conceptual placeholder for substance-like ideas that cannot or will not ever have a complete chemical definition but serve important regulatory or indexing purposes.
 
 ##
 
