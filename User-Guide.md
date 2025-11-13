@@ -547,7 +547,7 @@ This will review the Naming Organizations field that was hidden.
 9.	Under the Naming Organization field, click on the drop-down arrow. Scroll is on the right. Scroll up and down to view organizations. 
 10.	Select the organization.
 
-![image](https://github.com/user-attachments/assets/9f1b4bbf-3195-4cf7-8944-cfce9c868e7b)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image138.jpg)
 
 #### Brand/Trade name
 Brand Name is a name marketed under a proprietary, trademark-protected name (e.g., Brand names such as TYLENOL®, Mucinex®, LIPITOR®, Advil® should be registered as TYLENOL, MUCINEX, LIPITOR, and ADVIL, respectively.) The uppercase format makes the name discernable and promotes efficient queries.
@@ -560,12 +560,12 @@ A CAS Registry Number® (CAS RN®, CAS Numbers) is a unique code that they assig
 
 Codes found in CAS SciFinder® under the their Other Names and Identifiers section will be listed in uppercase letters, space in between, then numbers (e.g., LETTERS 123). The dash typically found in codes names are removed in SciFinder®. **When capturing these code names in GSRS, standardize to uppercase letters, replace the space with a hyphen, followed by numbers (e.g., covert LETTERS 123 to LETTERS-123; CI 981 to CI-981).**
 
-![image](https://github.com/user-attachments/assets/51ab1815-5658-4eb0-a88d-f0cb3088aaf4)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image140.jpg)
 
 ##### NSC Number
 NSC Numbers were originally known as Cancer Chemotherapy National Service Center numbers. These number are now managed by the NCI Developmental Therapeutics Program (DTP). To preserve the numbers and improve interoperability, NSC numbers are listed in the Names and Code sections of the registration form. 
 
-![image](https://github.com/user-attachments/assets/a3a26d0d-191e-49c9-8c7c-41012e15bede)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image142.png)
 
 #### Common name
 Common names are names used globally to refer to a substance. It is usually short, unique, and easy to recognize. Common names also include generic names assigned by INN, INCI, and/or USAN. Except for ones assigned by INN, common names should be formatted using sentence case, where the first letter of the name is capitalized and all other letters are lower case (e.g., Isopropyl alcohol). INN use all lowercase letters. Furthermore, names given by an organization need source tags (e.g., iloprost [INN]). See [source tag](https://github.com/ncats/gsrs3-main-deployment/wiki/User-Guide#source-tag) section.
