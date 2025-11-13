@@ -75,7 +75,7 @@ The Browse Substances feature lists all substance records in GSRS. The webpage t
 * Header and footer with viewing options (top and bottom)
 * Substance records
 
-![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image013.png)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/75591c345e0c8f07a579264085ead99e10739245/docs/images/user_guide_Folder/image013.png)
 
 ### Filters
 #### Facet View
