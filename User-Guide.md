@@ -675,8 +675,8 @@ New impurities are usually registered long after the active ingredient becomes a
 | Salt, solvate        |Salt/solvate --> Parent    |
 |----------------------|---------------------------|
 | Hydrate              |Solvate      --> Anhydrous |
-***
-### Examples of the relationship between select active ingredient, impurity, and salt/solvate
+
+Examples of the relationship between select active ingredient, impurity, and salt/solvate
 ![[image](https://gsrs.ncats.nih.gov/ginas/app/beta/substances/63f538c5-e639-4ea6-8d99-0fd02f87c99a)](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/impurityRelationshipAI_imp_saltsolvate.png)
 ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/impurityRelationshipAI_imp_saltsolvateII.png)
 
