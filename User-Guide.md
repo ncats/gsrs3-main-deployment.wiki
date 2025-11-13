@@ -309,7 +309,7 @@ Complex chemical structure searches that contain attach points, query atoms, and
 3.	Scroll down to Attach Point, Query Atoms, and Query. 
 4.	Move the mouse over to the right arrowhead to view options. 
 5.	Select query criteria or type in features when prompted
-![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image102.jpg)
+![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image102.png)
 
 #### Similarity
 The chemical structure similarity feature performs global similarity searches. The similarity is calculated using chemical fingerprints and applying the Tanimoto-Jaccard similarity equation. Therefore, a similarity cutoff value is displayed and adjustable. For example, a Tanimoto-Jaccard coefficient of 0.5 means that the chemical fingerprints of the query chemical and a different chemical have in common 50% of their fingerprints. Similarly, 0 means no fingerprints in common and 1 means both chemicals have all the same features. Keep in mind that 1 does not necessarily mean identical substances since the fingerprints may not capture every single feature. A similarity cutoff of 0.8 is recommended for the best results (i.e., similarity must be greater than 0.8). The lowest coefficient by default is 0.4. Slide the scale left and right to adjust and click search.
