@@ -850,8 +850,10 @@ Monographs | Pharmacopeia | Impurity specifications
 ## Manufacturing Process and Synthetic Scheme (Part of Group 4 Specific Substance)
 
 ## Concept
-Concepts are real substances that currently have an incomplete definition. The scientific definition may be incomplete because the molecular details are proprietary or there the substance has not been fully characterized. Concepts may be upgraded to a record and assigned a UNII at a later time.
-
+A Concept is a substance-like entity in the FDA system that either represents either:
+•	a real substance with insufficient information for full definition,
+•	a grouping term for related substances that may be promoted to specific substance records later, or
+•	useful conceptual placeholder for substance-like ideas that cannot or will not ever have a complete chemical definition but serve important regulatory or indexing purposes.
 
 ##
 
