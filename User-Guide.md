@@ -666,15 +666,11 @@ New impurities are usually registered long after the active ingredient becomes a
 4.	Scroll down the form to the Relationships section.
 5.	Click on Add Relationships (+) button.
 
-## Use this table to as a guide to properly map the relationship
-| If **Substance **is… | Then, **Type **is…        |
-|----------------------|---------------------------|
+### Use this table to as a guide to properly map the relationship
+| If Substance is…     | Then, Type is…            |
 | Active ingredient    |Parent       --> Impurity  |
-|----------------------|---------------------------|
 | Salt, solvate        |Salt/solvate --> Parent    |
-|----------------------|---------------------------|
 | Hydrate              |Solvate      --> Anhydrous |
-|----------------------|---------------------------|
 ***
 
 
