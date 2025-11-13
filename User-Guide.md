@@ -649,6 +649,35 @@ Note: This feature is beneficial for those who want to see the chemical structur
 ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image146.jpg)
 ![image](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/image148.jpg)
 
+## Related substance
+While in edit mode, the **Related Substance** is the substance you want to link to the record.
+## Type
+The **type **indicates the relationship between the record (i.e., the one you are editing) and the Related Substance. 
+
+## Impurity relationships
+The term impurity is broad term that collectively describes almost everything found in drug substances and drug products that are not the active ingredient. To simplify instructions, the term impurity will be used. You may use other terms as you see fit in your instance such as starting material, intermediate, reagent, side product, and etc. 
+
+Use the **PARENT <-> IMPURITY relationship** to link drug substance impurities **(i.e., free acid/free base form)** to the active ingredient. **The free acid/free base form is the impurity, which are normally identified as peaks in a chromatogram, where the counterion is not relevant.** Salt, solvate, and hydrate forms should be linked to the free acid/free base (Figure X). 
+
+New impurities are usually registered long after the active ingredient becomes a record. Therefore, it is likely you will have the impurity record open and in edit mode. The instructions below are written based on this assumption.
+1.	Go to the impurity record.
+2.	Click on the edit record icon (pencil icon).
+3.	Scroll down to the Relationships section
+4.	Scroll down the form to the Relationships section.
+5.	Click on Add Relationships (+) button.
+6.	Use this table to as a guide to properly map the relationship. 
+
+| If **Substance **is… || Then, **Type **is…        |
+|----------------------||---------------------------|
+| Active ingredient    ||Parent       --> Impurity  |
+|----------------------||---------------------------|
+| Salt, solvate        ||Salt/solvate --> Parent    |
+|----------------------||---------------------------|
+| Hydrate              ||Solvate      --> Anhydrous |
+|----------------------||---------------------------|
+***
+
+
 
 ***
 
