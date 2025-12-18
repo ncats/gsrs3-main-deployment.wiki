@@ -850,7 +850,7 @@ The syntax is written as Label_SRUHead-Label_SRUTail and delimited by a semi-col
 Monographs | Pharmacopeia | Impurity specifications
 
 ## Manufacturing Process and Synthetic Scheme (Part of Group 4 Specific Substance)
-[Full registration instructions here] (https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/Registering%20Synthetic%20Schemes%20GUIDE%20Public%2020251218.docx)
+[Full registration steps](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/images/user_guide_Folder/Registering%20Synthetic%20Schemes%20GUIDE%20Public%2020251218.docx)
 
 ## Concept
 A Concept is a substance-like entity in the FDA system that either represents either:
