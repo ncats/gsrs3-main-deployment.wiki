@@ -12,6 +12,8 @@ The mention of commercial products, their sources, or their use in connection wi
 |-------|----------------------|---------|------------------|
 |2.1    | GSRS v3.1.2          | FDA GSRS| August 12, 2025  |
 |-------|----------------------|---------|------------------|
+|2.2    | GSRS v3.1.3          | FDA GSRS| December 18, 2025|
+|-------|----------------------|---------|------------------|
 ***
 
 ## Introduction
