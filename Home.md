@@ -35,6 +35,7 @@ The GSRS Knowledge Center is your go-to hub for comprehensive documentation on G
 
 ### Deployment/Installation
 * [Main README.md](https://github.com/ncats/gsrs3-main-deployment/blob/main/README.md)
+* [Index to Repos and default branches](https://github.com/ncats/gsrs3-main-deployment/blob/awmisc_add_index_to_repos/docs/Index-to-common-GSRS-repositories-and-branches.md)
 * [Basic Installation and deployment manual](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/public_example_instructions_to_install_%26_configure_Tomcat_pull_%26_build_the_code_deploy_configure_and_test_GSRSv3.0.md)
 * [How configuration works guide 3.1.2 and later](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-configuration-works-3.1.2.md)
 * [How configuration works guide 3.1.1 and earlier](https://github.com/ncats/gsrs3-main-deployment/blob/main/docs/how-configuration-works.md)
